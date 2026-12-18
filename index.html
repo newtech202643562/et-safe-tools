@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>الأدوات الآمنة — التكنولوجيون المصريون</title>
+<meta name="description" content="دليل عربي لأدوات أمن وخصوصية مؤكدة، وذكاء اصطناعي يعمل بدون إنترنت، وأدوات مفتوحة المصدر. كل أداة بتفاصيلها وخطوات تسطيبها ورابطها الرسمي.">
+<link rel="canonical" href="https://newtech202643562.github.io/et-safe-tools/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ar_AR">
+<meta property="og:title" content="الأدوات الآمنة — التكنولوجيون المصريون">
+<meta property="og:description" content="دليل عربي لأدوات أمن وخصوصية مؤكدة، وذكاء اصطناعي يعمل بدون إنترنت، وأدوات مفتوحة المصدر. كل أداة بتفاصيلها وخطوات تسطيبها ورابطها الرسمي.">
+<meta property="og:url" content="https://newtech202643562.github.io/et-safe-tools/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f5f7fb">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem("et-theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+</head>
+<body>
+<header class="top">
+ <div class="wrap top-in">
+  <a class="brand" href="./"><span class="emblem" aria-hidden="true">ET</span><span class="brand-t"><b>التكنولوجيون المصريون</b><small>EGYPTIAN TECHNOLOGISTS</small></span></a>
+  <nav class="main-nav" aria-label="القائمة الرئيسية">
+   <a href="https://egyptiantechnologists.com/" rel="noopener">الرئيسية</a>
+   <a href="https://egyptiantechnologists.com/courses" rel="noopener">الدورات</a>
+   <a href="https://egyptiantechnologists.com/roadmaps" rel="noopener">المسارات</a>
+   <a href="https://egyptiantechnologists.com/blog" rel="noopener">المدونة</a>
+   <a href="https://egyptiantechnologists.com/et-guides/" class="on" rel="noopener">درع</a>
+  </nav>
+  <button id="theme" class="icon-btn" type="button" aria-label="تبديل الوضع الليلي">◐</button>
+ </div>
+ <div class="subnav"><div class="wrap sub-in"><b class="gold">أدلة وأدوات</b><a href="#" data-tab="" class="tab active">الأدوات</a><a href="#" data-tab="security" class="tab">أمن وحماية مؤكدة التأمين <span class="c">22</span></a><a href="#" data-tab="ai" class="tab">الذكاء الاصطناعي الأوفلاين <span class="c">15</span></a><a href="#" data-tab="oss" class="tab">أدوات مفتوحة المصدر آمنة <span class="c">15</span></a></div></div>
+</header>
+<div class="crumbs"><div class="wrap">الأدلة <span>›</span> <b>الأدوات الآمنة</b></div></div>
+
+<section class="hero"><div class="wrap">
+ <span class="badge">دليل مفتوح</span>
+ <h1>الأدوات الآمنة</h1>
+ <p>بحث وفلترة في 52 أداة: 22 للأمن والخصوصية، 15 للذكاء الاصطناعي الأوفلاين، و15 من الأدوات المفتوحة المصدر. كل بيان مأخوذ من المستودع الرسمي وقت البناء.</p>
+ <div class="pills"><span>52 أداة</span><span>فلترة بالنوع والمستوى والمنصة</span><span>بحث عربي</span><span>يعمل على الموبايل</span></div>
+</div></section>
+
+<main class="wrap layout">
+ <aside class="filters" aria-label="الفلاتر">
+  <button id="fToggle" class="fbtn" type="button">الفلاتر</button>
+  <div class="fbody">
+  <label class="lbl" for="q">بحث</label>
+  <input id="q" type="search" placeholder="ابحث باسم الأداة أو وصفها…" autocomplete="off">
+  <label class="lbl" for="sort">الترتيب</label>
+  <select id="sort"><option value="def">الترتيب الافتراضي</option><option value="alpha">أبجدي (إنجليزي)</option><option value="stars">الأكثر نجومًا</option></select>
+  <label class="lbl" for="cat">القسم</label><select id="cat"><option value="">كل الأقسام</option><option value="security">أمن وحماية مؤكدة التأمين</option><option value="ai">الذكاء الاصطناعي الأوفلاين</option><option value="oss">أدوات مفتوحة المصدر آمنة</option></select>
+  <label class="lbl" for="sub">النوع</label><select id="sub"><option value="">كل الأنواع</option><optgroup label="أمن وحماية مؤكدة التأمين"><option value="مدير كلمات المرور">مدير كلمات المرور</option><option value="المصادقة الثنائية (2FA)">المصادقة الثنائية (2FA)</option><option value="التشفير">التشفير</option><option value="الشبكات وVPN">الشبكات وVPN</option><option value="حماية الخصوصية">حماية الخصوصية</option><option value="فحص الملفات والروابط">فحص الملفات والروابط</option></optgroup><optgroup label="الذكاء الاصطناعي الأوفلاين"><option value="تشغيل النماذج محليًا">تشغيل النماذج محليًا</option><option value="واجهات وملفاتك">واجهات وملفاتك</option><option value="الصوت والصورة والترجمة">الصوت والصورة والترجمة</option></optgroup><optgroup label="أدوات مفتوحة المصدر آمنة"><option value="التطوير">التطوير</option><option value="إنتاجية">إنتاجية</option><option value="التصميم">التصميم</option><option value="الوسائط">الوسائط</option><option value="أدوات عامة">أدوات عامة</option></optgroup></select>
+  <label class="lbl" for="lvl">مستوى الخبرة</label><select id="lvl"><option value="">كل المستويات</option><option value="مبتدئ">مبتدئ</option><option value="متوسط">متوسط</option><option value="متقدم">متقدم</option></select>
+  <div class="lbl">المنصة</div><div class="chks"><label class="chk"><input type="checkbox" name="plat" value="ويندوز"> ويندوز</label><label class="chk"><input type="checkbox" name="plat" value="ماك"> ماك</label><label class="chk"><input type="checkbox" name="plat" value="لينكس"> لينكس</label><label class="chk"><input type="checkbox" name="plat" value="أندرويد"> أندرويد</label><label class="chk"><input type="checkbox" name="plat" value="iOS"> iOS</label><label class="chk"><input type="checkbox" name="plat" value="المتصفح"> المتصفح</label></div>
+  <label class="lbl" for="per">في الصفحة</label><select id="per"><option>12</option><option>24</option><option selected>60</option></select>
+  <button id="reset" class="btn ghost full" type="button">مسح الفلاتر</button>
+  </div>
+ </aside>
+ <div class="res">
+  <div class="count" id="count" role="status" aria-live="polite"></div>
+  <div class="grid" id="grid">
+<article class="card" id="keepassxc" data-cat="security" data-sub="مدير كلمات المرور" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="30699" data-name="keepassxc" data-search="keepassxc keepassxc مدير كلمات مرور يحفظ بياناتك في ملف مشفّر على جهازك بدون حساب أو خادم. يدعم رموز totp ومفاتيح المرور وتعبئة المتصفح. مدير كلمات المرور من يريد خزنة كلمات مرور محلية بالكامل وتحت سيطرته.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">K</div><div><h3>KeePassXC</h3><div class="sub">مدير كلمات المرور</div></div></div>
+<p class="desc">مدير كلمات مرور يحفظ بياناتك في ملف مشفّر على جهازك بدون حساب أو خادم. يدعم رموز TOTP ومفاتيح المرور وتعبئة المتصفح.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-2.0 أو GPL-3.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">30,699</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد خزنة كلمات مرور محلية بالكامل وتحت سيطرته.</p>
+<h4>خطوات التسطيب</h4><ol><li>افتح صفحة التنزيل الرسمية keepassxc.org وحمّل النسخة المناسبة لنظامك.</li><li>على ويندوز شغّل المثبّت MSI أو استخدم النسخة المحمولة؛ على ماك اسحب التطبيق إلى Applications؛ على لينكس استخدم مدير الحزم أو AppImage.</li><li>أنشئ قاعدة بيانات جديدة وضع لها عبارة مرور طويلة (ويمكن إضافة ملف مفتاح).</li><li>ثبّت إضافة KeePassXC-Browser من متجر إضافات متصفحك إن أردت التعبئة التلقائية.</li><li>احتفظ بنسخة احتياطية من ملف القاعدة في مكانين على الأقل.</li></ol>
+<h4>المتطلبات</h4><p>لا متطلبات خاصة، يعمل على أي جهاز حديث.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>تخزين محلي بلا حساب</li><li>يدعم TOTP ومفاتيح المرور</li><li>مفتوح المصدر بالكامل</li></ul></div><div><h4>العيوب</h4><ul><li>لا مزامنة مدمجة، تحتاج Syncthing أو خدمة ملفات</li><li>لا تطبيق رسمي للجوال</li></ul></div></div>
+<h4>البدائل</h4><p>Bitwarden (يحتاج حساب أو خادم)</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: keepassxreboot/keepassxc</li><li>الرخصة: GPL-2.0 أو GPL-3.0</li><li>نجوم المستودع: 30,699 وآخر نشاط في المستودع: 2026-12-15 (وقت البناء 2026-12-18)</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/keepassxreboot/keepassxc" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://keepassxc.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="aegis-authenticator" data-cat="security" data-sub="المصادقة الثنائية (2FA)" data-level="مبتدئ" data-plat="أندرويد" data-stars="13859" data-name="aegis authenticator" data-search="aegis authenticator aegis authenticator تطبيق أندرويد لتوليد رموز التحقق بخطوتين (totp/hotp) مع خزنة مشفّرة ونسخ احتياطي قابل للتصدير. المصادقة الثنائية (2fa) كل من يستخدم 2fa على أندرويد ويريد تطبيقًا غير مرتبط بسحابة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">A</div><div><h3>Aegis Authenticator</h3><div class="sub">المصادقة الثنائية (2FA)</div></div></div>
+<p class="desc">تطبيق أندرويد لتوليد رموز التحقق بخطوتين (TOTP/HOTP) مع خزنة مشفّرة ونسخ احتياطي قابل للتصدير.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">أندرويد</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">13,859</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v3.4.3</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>كل من يستخدم 2FA على أندرويد ويريد تطبيقًا غير مرتبط بسحابة.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل التطبيق من الصفحة الرسمية للإصدارات على GitHub أو من F-Droid أو Google Play.</li><li>عند أول تشغيل اختر تشفير الخزنة بكلمة مرور وفعّل فتحها بالبصمة.</li><li>أضف حساباتك بمسح رمز QR من إعدادات الأمان في كل موقع.</li><li>من الإعدادات صدّر نسخة احتياطية مشفّرة واحفظها خارج الهاتف.</li></ol>
+<h4>المتطلبات</h4><p>أندرويد.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>خزنة مشفّرة</li><li>نسخ احتياطي مشفّر</li><li>بلا حساب ولا إنترنت</li></ul></div><div><h4>العيوب</h4><ul><li>أندرويد فقط</li></ul></div></div>
+<h4>البدائل</h4><p>2FAS أو Ente Auth</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: beemdevelopment/Aegis</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 13,859 وآخر نشاط في المستودع: 2026-11-27 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v3.4.3</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/beemdevelopment/Aegis" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://getaegis.app" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="ente-auth" data-cat="security" data-sub="المصادقة الثنائية (2FA)" data-level="مبتدئ" data-plat="أندرويد|iOS|ويندوز|ماك|لينكس|المتصفح" data-stars="31156" data-name="ente auth" data-search="ente auth (من مشروع ente) ente auth تطبيق مصادقة مفتوح المصدر يمكن مزامنته بين أجهزتك بتشفير من طرف إلى طرف، ويعمل أيضًا بدون حساب. المستودع يضم أيضًا تطبيقات ente الأخرى. المصادقة الثنائية (2fa) من يريد رموز 2fa متزامنة على أكثر من جهاز.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">E</div><div><h3>Ente Auth (من مشروع Ente)</h3><div class="sub">المصادقة الثنائية (2FA)</div></div></div>
+<p class="desc">تطبيق مصادقة مفتوح المصدر يمكن مزامنته بين أجهزتك بتشفير من طرف إلى طرف، ويعمل أيضًا بدون حساب. المستودع يضم أيضًا تطبيقات Ente الأخرى.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">AGPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">أندرويد</span><span class="tag plat">iOS</span><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span><span class="tag plat">المتصفح</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">31,156</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد رموز 2FA متزامنة على أكثر من جهاز.</p>
+<h4>خطوات التسطيب</h4><ol><li>ادخل إلى ente.io وحمّل تطبيق Auth لنظامك أو استخدم صفحة الإصدارات في المستودع.</li><li>يمكنك استخدام التطبيق بدون حساب أو إنشاء حساب للمزامنة.</li><li>أضف رموزك بمسح QR أو باستيراد ملف من تطبيق آخر.</li><li>فعّل النسخ الاحتياطي واحفظ مفتاح الاسترجاع في مكان آمن.</li></ol>
+<h4>المتطلبات</h4><p>جهاز حديث بأي نظام مدعوم.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>مزامنة مشفّرة</li><li>منصات كثيرة</li><li>يستورد من تطبيقات أخرى</li></ul></div><div><h4>العيوب</h4><ul><li>المزامنة تعتمد على خدمة Ente (أو خادم تستضيفه بنفسك)</li></ul></div></div>
+<h4>البدائل</h4><p>Aegis للاستخدام المحلي فقط</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: ente-io/ente</li><li>الرخصة: AGPL-3.0</li><li>نجوم المستودع: 31,156 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul><p class="note">ملاحظة: المستودع يضم عدة تطبيقات، والأرقام للمستودع كله.</p>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/ente-io/ente" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://ente.io" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="cryptomator" data-cat="security" data-sub="التشفير" data-level="متوسط" data-plat="ويندوز|ماك|لينكس|أندرويد|iOS" data-stars="16725" data-name="cryptomator" data-search="cryptomator cryptomator ينشئ خزنة مشفّرة داخل أي مجلد، بما في ذلك مجلدات المزامنة السحابية، فتُشفّر الملفات قبل أن تصل للسحابة. التشفير من يخزّن ملفات حساسة في google drive أو dropbox أو غيرهما.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">C</div><div><h3>Cryptomator</h3><div class="sub">التشفير</div></div></div>
+<p class="desc">ينشئ خزنة مشفّرة داخل أي مجلد، بما في ذلك مجلدات المزامنة السحابية، فتُشفّر الملفات قبل أن تصل للسحابة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span><span class="tag plat">أندرويد</span><span class="tag plat">iOS</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">16,725</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">1.20.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يخزّن ملفات حساسة في Google Drive أو Dropbox أو غيرهما.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل النسخة الرسمية من cryptomator.org (سطح المكتب) أو من صفحة الإصدارات.</li><li>ثبّت التطبيق ثم اختر إنشاء خزنة جديدة داخل مجلد المزامنة.</li><li>ضع كلمة مرور قوية واحفظ مفتاح الاسترجاع.</li><li>افتح الخزنة، فتظهر كقرص افتراضي تضع فيه ملفاتك.</li></ol>
+<h4>المتطلبات</h4><p>جافا مضمّنة في المثبّت الرسمي.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>شفاف للمستخدم</li><li>لا يعتمد على مزوّد سحابي</li><li>مدقَّق ومعروف</li></ul></div><div><h4>العيوب</h4><ul><li>واجهة جافا قد تبدو ثقيلة على أجهزة ضعيفة</li></ul></div></div>
+<h4>البدائل</h4><p>VeraCrypt لتشفير الأقراص</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: cryptomator/cryptomator</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 16,725 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 1.20.0</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/cryptomator/cryptomator" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://cryptomator.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="veracrypt" data-cat="security" data-sub="التشفير" data-level="متقدم" data-plat="ويندوز|ماك|لينكس" data-stars="12370" data-name="veracrypt" data-search="veracrypt veracrypt تشفير أقراص وأقسام وحاويات ملفات، مع إمكانية إنشاء حجم مخفي. استمرار لمشروع truecrypt. التشفير من يحتاج تشفير قرص كامل أو حاوية ملفات قوية على سطح المكتب.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">V</div><div><h3>VeraCrypt</h3><div class="sub">التشفير</div></div></div>
+<p class="desc">تشفير أقراص وأقسام وحاويات ملفات، مع إمكانية إنشاء حجم مخفي. استمرار لمشروع TrueCrypt.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">رخصة مركّبة: Apache 2.0 مع TrueCrypt License (راجع License.txt)</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">12,370</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">VeraCrypt_1.26.31</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يحتاج تشفير قرص كامل أو حاوية ملفات قوية على سطح المكتب.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل المثبّت من veracrypt.io وتحقق من التوقيع أو البصمة المنشورة هناك.</li><li>شغّل التثبيت ثم اختر Create Volume.</li><li>اختر حاوية ملف أو قسمًا أو قرصًا، ثم خوارزمية التشفير وحجم الحاوية.</li><li>ضع كلمة مرور طويلة وحرّك الفأرة لتوليد العشوائية، ثم Format.</li><li>اربط الحاوية بحرف قرص من Mount وأدخل كلمة المرور.</li></ol>
+<h4>المتطلبات</h4><p>تشفير قرص النظام يحتاج مهارة وحذرًا. اعمل نسخة احتياطية قبل أي شيء.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>تشفير قوي ومجرّب</li><li>حجم مخفي</li><li>مدرج في PrivacyGuides</li></ul></div><div><h4>العيوب</h4><ul><li>واجهة معقدة للمبتدئ</li><li>خطر فقدان البيانات عند الخطأ</li></ul></div></div>
+<h4>البدائل</h4><p>Cryptomator للمزامنة السحابية</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: veracrypt/VeraCrypt</li><li>الرخصة: رخصة مركّبة: Apache 2.0 مع TrueCrypt License (راجع License.txt)</li><li>نجوم المستودع: 12,370 وآخر نشاط في المستودع: 2026-12-14 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: VeraCrypt_1.26.31</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/veracrypt/VeraCrypt" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://veracrypt.io" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="age" data-cat="security" data-sub="التشفير" data-level="متقدم" data-plat="ويندوز|ماك|لينكس" data-stars="24972" data-name="age" data-search="age age أداة سطر أوامر بسيطة لتشفير الملفات بمفاتيح عامة أو بكلمة مرور، بتصميم صغير بدون إعدادات معقدة. التشفير المطورون ومن يريد تشفير ملفات أو نسخ احتياطية من الطرفية.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">A</div><div><h3>age</h3><div class="sub">التشفير</div></div></div>
+<p class="desc">أداة سطر أوامر بسيطة لتشفير الملفات بمفاتيح عامة أو بكلمة مرور، بتصميم صغير بدون إعدادات معقدة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">BSD-3-Clause</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">24,972</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.4.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المطورون ومن يريد تشفير ملفات أو نسخ احتياطية من الطرفية.</p>
+<h4>خطوات التسطيب</h4><ol><li>ثبّت الأداة: على ماك brew install age، وعلى دبيان وأوبونتو apt install age، أو حمّل الملف التنفيذي من الإصدارات.</li><li>ولّد مفتاحًا: age-keygen -o key.txt واحفظ الملف بأمان.</li><li>شفّر ملفًا: age -r المفتاح_العام -o secret.txt.age secret.txt</li><li>فكّ التشفير: age --decrypt -i key.txt secret.txt.age &gt; secret.txt</li></ol>
+<h4>المتطلبات</h4><p>سطر أوامر فقط.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>بسيط وصغير</li><li>لا خيارات خطرة</li><li>مناسب للسكربتات</li></ul></div><div><h4>العيوب</h4><ul><li>بلا واجهة رسومية</li></ul></div></div>
+<h4>البدائل</h4><p>GnuPG (أقدم وأعقد)</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: FiloSottile/age</li><li>الرخصة: BSD-3-Clause</li><li>نجوم المستودع: 24,972 وآخر نشاط في المستودع: 2026-12-01 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.4.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/FiloSottile/age" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="gocryptfs" data-cat="security" data-sub="التشفير" data-level="متقدم" data-plat="لينكس|ماك" data-stars="4849" data-name="gocryptfs" data-search="gocryptfs gocryptfs نظام ملفات مشفّر فوق fuse، يشفّر كل ملف على حدة فيسهل رفعه للمزامنة. التشفير مستخدمو لينكس الذين يريدون مجلدًا مشفّرًا بأداء جيد.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">G</div><div><h3>gocryptfs</h3><div class="sub">التشفير</div></div></div>
+<p class="desc">نظام ملفات مشفّر فوق FUSE، يشفّر كل ملف على حدة فيسهل رفعه للمزامنة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">لينكس</span><span class="tag plat">ماك</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">4,849</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v2.7.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>مستخدمو لينكس الذين يريدون مجلدًا مشفّرًا بأداء جيد.</p>
+<h4>خطوات التسطيب</h4><ol><li>ثبّته من مدير حزم توزيعتك أو من صفحة الإصدارات.</li><li>أنشئ مجلدًا مشفّرًا: gocryptfs -init cipher</li><li>اربطه: gocryptfs cipher plain وأدخل كلمة المرور.</li><li>احفظ الـ master key الذي يظهر عند الإنشاء خارج الجهاز.</li></ol>
+<h4>المتطلبات</h4><p>يحتاج FUSE.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>أداء جيد</li><li>مناسب للمزامنة</li><li>بسيط</li></ul></div><div><h4>العيوب</h4><ul><li>الدعم على ماك محدود وأقل استقرارًا</li></ul></div></div>
+<h4>البدائل</h4><p>Cryptomator</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: rfjakob/gocryptfs</li><li>الرخصة: MIT</li><li>نجوم المستودع: 4,849 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v2.7.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/rfjakob/gocryptfs" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="tailscale" data-cat="security" data-sub="الشبكات وVPN" data-level="متوسط" data-plat="ويندوز|ماك|لينكس|أندرويد|iOS" data-stars="41098" data-name="tailscale" data-search="tailscale (العميل) tailscale شبكة خاصة مبنية على wireguard تربط أجهزتك ببعضها كأنها في شبكة واحدة. شيفرة العميل مفتوحة، وخدمة التنسيق خدمة مستضافة. الشبكات وvpn من يريد الوصول لأجهزته المنزلية أو خوادمه بأمان.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">T</div><div><h3>Tailscale (العميل)</h3><div class="sub">الشبكات وVPN</div></div></div>
+<p class="desc">شبكة خاصة مبنية على WireGuard تربط أجهزتك ببعضها كأنها في شبكة واحدة. شيفرة العميل مفتوحة، وخدمة التنسيق خدمة مستضافة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">BSD-3-Clause</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span><span class="tag plat">أندرويد</span><span class="tag plat">iOS</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">41,098</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.106.7</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد الوصول لأجهزته المنزلية أو خوادمه بأمان.</p>
+<h4>خطوات التسطيب</h4><ol><li>أنشئ حسابًا من tailscale.com وحمّل العميل لنظامك.</li><li>سجّل الدخول على كل جهاز تريد ربطه.</li><li>من لوحة التحكم تحقق من ظهور الأجهزة وعناوينها الداخلية.</li><li>فعّل المصادقة الثنائية على حساب الدخول.</li></ol>
+<h4>المتطلبات</h4><p>حساب مع مزوّد هوية.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>إعداد سريع</li><li>WireGuard تحت الغطاء</li><li>شيفرة العميل مفتوحة</li></ul></div><div><h4>العيوب</h4><ul><li>خدمة التنسيق ليست مفتوحة المصدر بالكامل</li></ul></div></div>
+<h4>البدائل</h4><p>WireGuard مباشرة (إعداد يدوي)</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: tailscale/tailscale</li><li>الرخصة: BSD-3-Clause</li><li>نجوم المستودع: 41,098 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.106.7</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/tailscale/tailscale" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://tailscale.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="mullvad-vpn" data-cat="security" data-sub="الشبكات وVPN" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس|أندرويد|iOS" data-stars="7887" data-name="mullvad vpn" data-search="mullvad vpn (التطبيق) mullvad vpn تطبيق vpn رسمي مفتوح المصدر لخدمة mullvad، يدعم wireguard وقاطع اتصال عند سقوط الشبكة. الشبكات وvpn من يحتاج vpn بسياسة خصوصية واضحة وتطبيق يمكن تدقيقه.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">M</div><div><h3>Mullvad VPN (التطبيق)</h3><div class="sub">الشبكات وVPN</div></div></div>
+<p class="desc">تطبيق VPN رسمي مفتوح المصدر لخدمة Mullvad، يدعم WireGuard وقاطع اتصال عند سقوط الشبكة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span><span class="tag plat">أندرويد</span><span class="tag plat">iOS</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">7,887</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يحتاج VPN بسياسة خصوصية واضحة وتطبيق يمكن تدقيقه.</p>
+<h4>خطوات التسطيب</h4><ol><li>أنشئ حسابًا من mullvad.net (يُعطى رقم حساب بدون بريد).</li><li>حمّل التطبيق من الموقع الرسمي وثبّته.</li><li>أدخل رقم الحساب ثم اضغط Connect.</li><li>فعّل Always require VPN من الإعدادات.</li></ol>
+<h4>المتطلبات</h4><p>الخدمة مدفوعة.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>بلا بريد إلكتروني للتسجيل</li><li>التطبيق مفتوح المصدر</li><li>مدرج في PrivacyGuides</li></ul></div><div><h4>العيوب</h4><ul><li>الخدمة نفسها مدفوعة</li></ul></div></div>
+<h4>البدائل</h4><p>Proton VPN</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: mullvad/mullvadvpn-app</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 7,887 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul><p class="note">التطبيق مفتوح لكن الخدمة مدفوعة.</p>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/mullvad/mullvadvpn-app" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://mullvad.net" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="proton-vpn" data-cat="security" data-sub="الشبكات وVPN" data-level="مبتدئ" data-plat="أندرويد" data-stars="4454" data-name="proton vpn" data-search="proton vpn لأندرويد proton vpn تطبيق أندرويد الرسمي لـ proton vpn بشيفرة مفتوحة، مع خطة مجانية محدودة. الشبكات وvpn مستخدمو أندرويد الذين يريدون vpn بخطة مجانية.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">P</div><div><h3>Proton VPN لأندرويد</h3><div class="sub">الشبكات وVPN</div></div></div>
+<p class="desc">تطبيق أندرويد الرسمي لـ Proton VPN بشيفرة مفتوحة، مع خطة مجانية محدودة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">أندرويد</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">4,454</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">5.22.38.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>مستخدمو أندرويد الذين يريدون VPN بخطة مجانية.</p>
+<h4>خطوات التسطيب</h4><ol><li>ثبّت التطبيق من Google Play أو من صفحة الإصدارات الرسمية.</li><li>أنشئ حسابًا من protonvpn.com وسجّل الدخول.</li><li>اختر خادمًا واضغط Connect.</li><li>فعّل Kill Switch من الإعدادات.</li></ol>
+<h4>المتطلبات</h4><p>أندرويد.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>شيفرة التطبيق مفتوحة</li><li>خطة مجانية</li><li>مدرج في PrivacyGuides</li></ul></div><div><h4>العيوب</h4><ul><li>الخطة المجانية محدودة الخوادم</li></ul></div></div>
+<h4>البدائل</h4><p>Mullvad VPN</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: ProtonVPN/android-app</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 4,454 وآخر نشاط في المستودع: 2026-12-15 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 5.22.38.0</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/ProtonVPN/android-app" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://protonvpn.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="syncthing" data-cat="security" data-sub="الشبكات وVPN" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="91819" data-name="syncthing" data-search="syncthing syncthing مزامنة ملفات مباشرة بين أجهزتك بدون خادم وسيط، بتشفير للنقل. الشبكات وvpn من يريد مزامنة مجلدات بدون سحابة طرف ثالث.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">S</div><div><h3>Syncthing</h3><div class="sub">الشبكات وVPN</div></div></div>
+<p class="desc">مزامنة ملفات مباشرة بين أجهزتك بدون خادم وسيط، بتشفير للنقل.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MPL-2.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">91,819</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v2.2.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد مزامنة مجلدات بدون سحابة طرف ثالث.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل الإصدار من syncthing.net أو من صفحة الإصدارات.</li><li>شغّل Syncthing وافتح الواجهة على http://127.0.0.1:8384</li><li>اضبط كلمة مرور للواجهة من Settings.</li><li>أضف جهازًا آخر بمعرّفه (Device ID) واقبل الطلب على الجهة الأخرى.</li><li>شارك المجلدات المطلوبة.</li></ol>
+<h4>المتطلبات</h4><p>يعمل على الخلفية بموارد قليلة.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>بلا سحابة</li><li>مفتوح ومنتشر</li><li>مدرج في PrivacyGuides</li></ul></div><div><h4>العيوب</h4><ul><li>إعداد أولي يدوي</li><li>لا نسخة رسمية لأندرويد داخل نفس المستودع</li></ul></div></div>
+<h4>البدائل</h4><p>Nextcloud أو rsync</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: syncthing/syncthing</li><li>الرخصة: MPL-2.0</li><li>نجوم المستودع: 91,819 وآخر نشاط في المستودع: 2026-12-15 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v2.2.0</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul><p class="note">يظهر أيضًا في قسم الأدوات العامة.</p>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/syncthing/syncthing" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://syncthing.net" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="ublock-origin" data-cat="security" data-sub="حماية الخصوصية" data-level="مبتدئ" data-plat="المتصفح" data-stars="70352" data-name="ublock origin" data-search="ublock origin ublock origin حاجب إعلانات ومتتبعات خفيف على المتصفح، يعتمد قوائم مرشحات قابلة للتعديل. حماية الخصوصية كل مستخدم للمتصفح.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">U</div><div><h3>uBlock Origin</h3><div class="sub">حماية الخصوصية</div></div></div>
+<p class="desc">حاجب إعلانات ومتتبعات خفيف على المتصفح، يعتمد قوائم مرشحات قابلة للتعديل.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">المتصفح</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">70,352</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">1.77.4</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>كل مستخدم للمتصفح.</p>
+<h4>خطوات التسطيب</h4><ol><li>افتح متجر إضافات متصفحك وابحث عن uBlock Origin، وتأكد أن المطوّر هو Raymond Hill (gorhill).</li><li>اضغط تثبيت.</li><li>اضغط أيقونة الإضافة وافتح الإعدادات لإضافة قوائم إضافية إن أردت.</li></ol>
+<h4>المتطلبات</h4><p>متصفح حديث.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>خفيف على الذاكرة</li><li>قوائم قابلة للتعديل</li><li>مدرج في PrivacyGuides</li></ul></div><div><h4>العيوب</h4><ul><li>انتبه لأسماء مشابهة مزيفة في المتاجر</li></ul></div></div>
+<h4>البدائل</h4><p>Privacy Badger</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: gorhill/uBlock</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 70,352 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 1.77.4</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/gorhill/uBlock" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="privacy-badger" data-cat="security" data-sub="حماية الخصوصية" data-level="مبتدئ" data-plat="المتصفح" data-stars="3913" data-name="privacy badger" data-search="privacy badger privacy badger إضافة من مؤسسة الحدود الإلكترونية تتعلّم من سلوك المواقع وتحجب المتتبعات تلقائيًا بلا قوائم يدوية. حماية الخصوصية من يريد حماية بسيطة تلقائية ضد التتبع.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">P</div><div><h3>Privacy Badger</h3><div class="sub">حماية الخصوصية</div></div></div>
+<p class="desc">إضافة من مؤسسة الحدود الإلكترونية تتعلّم من سلوك المواقع وتحجب المتتبعات تلقائيًا بلا قوائم يدوية.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0 أو أحدث</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">المتصفح</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">3,913</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">release-2026.9.15</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد حماية بسيطة تلقائية ضد التتبع.</p>
+<h4>خطوات التسطيب</h4><ol><li>افتح privacybadger.org من متصفحك.</li><li>اضغط زر التثبيت الموافق لمتصفحك.</li><li>تصفّح كالمعتاد، وستحجب الإضافة المتتبعات تلقائيًا.</li></ol>
+<h4>المتطلبات</h4><p>متصفح حديث.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>تعمل تلقائيًا</li><li>من منظمة معروفة</li><li>بدون إعداد</li></ul></div><div><h4>العيوب</h4><ul><li>أقل تحكمًا من uBlock Origin</li></ul></div></div>
+<h4>البدائل</h4><p>uBlock Origin</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: EFForg/privacybadger</li><li>الرخصة: GPL-3.0 أو أحدث</li><li>نجوم المستودع: 3,913 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: release-2026.9.15</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/EFForg/privacybadger" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://privacybadger.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="clearurls" data-cat="security" data-sub="حماية الخصوصية" data-level="مبتدئ" data-plat="المتصفح" data-stars="5179" data-name="clearurls" data-search="clearurls clearurls تنظّف الروابط من معاملات التتبع قبل فتحها أو مشاركتها. حماية الخصوصية من يشارك روابط كثيرة ويريد إزالة التتبع منها.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">C</div><div><h3>ClearURLs</h3><div class="sub">حماية الخصوصية</div></div></div>
+<p class="desc">تنظّف الروابط من معاملات التتبع قبل فتحها أو مشاركتها.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">LGPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">المتصفح</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">5,179</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">1.28.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يشارك روابط كثيرة ويريد إزالة التتبع منها.</p>
+<h4>خطوات التسطيب</h4><ol><li>افتح clearurls.xyz واختر متصفحك.</li><li>ثبّت الإضافة من المتجر الرسمي.</li><li>ستُنظَّف الروابط تلقائيًا عند التنقل.</li></ol>
+<h4>المتطلبات</h4><p>متصفح حديث.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>خفيفة</li><li>تنظف الروابط تلقائيًا</li></ul></div><div><h4>العيوب</h4><ul><li>قد تكسر روابط نادرة، يمكن استثناء الموقع</li></ul></div></div>
+<h4>البدائل</h4><p>حماية التتبع المدمجة في متصفحك</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: ClearURLs/Addon</li><li>الرخصة: LGPL-3.0</li><li>نجوم المستودع: 5,179 وآخر نشاط في المستودع: 2026-11-21 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 1.28.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/ClearURLs/Addon" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://clearurls.xyz" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="signal" data-cat="security" data-sub="حماية الخصوصية" data-level="مبتدئ" data-plat="أندرويد" data-stars="29814" data-name="signal" data-search="signal لأندرويد signal تطبيق مراسلة بتشفير من طرف إلى طرف بشيفرة مفتوحة، مع مكالمات صوتية ومرئية. حماية الخصوصية كل من يريد مراسلة خاصة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">S</div><div><h3>Signal لأندرويد</h3><div class="sub">حماية الخصوصية</div></div></div>
+<p class="desc">تطبيق مراسلة بتشفير من طرف إلى طرف بشيفرة مفتوحة، مع مكالمات صوتية ومرئية.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">AGPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">أندرويد</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">29,814</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v8.39.5</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>كل من يريد مراسلة خاصة.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل Signal من Google Play أو من signal.org.</li><li>سجّل برقم هاتفك.</li><li>أنشئ PIN وفعّل قفل التسجيل.</li><li>تحقق من أرقام الأمان مع جهات الاتصال المهمة.</li></ol>
+<h4>المتطلبات</h4><p>رقم هاتف.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>تشفير من طرف إلى طرف</li><li>شيفرة مفتوحة</li><li>مدرج في PrivacyGuides</li></ul></div><div><h4>العيوب</h4><ul><li>يتطلب رقم هاتف</li></ul></div></div>
+<h4>البدائل</h4><p>Briar أو Session</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: signalapp/Signal-Android</li><li>الرخصة: AGPL-3.0</li><li>نجوم المستودع: 29,814 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v8.39.5</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/signalapp/Signal-Android" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://signal.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="signal-desktop" data-cat="security" data-sub="حماية الخصوصية" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="16803" data-name="signal desktop" data-search="signal لسطح المكتب signal desktop نسخة سطح المكتب من signal، تُربط بحساب الهاتف. حماية الخصوصية من يعمل على حاسوب ويريد المراسلة الآمنة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">S</div><div><h3>Signal لسطح المكتب</h3><div class="sub">حماية الخصوصية</div></div></div>
+<p class="desc">نسخة سطح المكتب من Signal، تُربط بحساب الهاتف.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">AGPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">16,803</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v8.39.2</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يعمل على حاسوب ويريد المراسلة الآمنة.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل التطبيق من signal.org/download.</li><li>شغّله وامسح رمز QR من تطبيق Signal على هاتفك.</li><li>فعّل القفل بكلمة مرور على الجهاز.</li></ol>
+<h4>المتطلبات</h4><p>حساب Signal على الهاتف.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>نفس مستوى الخصوصية</li><li>مفتوح المصدر</li></ul></div><div><h4>العيوب</h4><ul><li>يحتاج الهاتف للربط الأول</li></ul></div></div>
+<h4>البدائل</h4><p>Signal على الهاتف فقط</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: signalapp/Signal-Desktop</li><li>الرخصة: AGPL-3.0</li><li>نجوم المستودع: 16,803 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v8.39.2</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/signalapp/Signal-Desktop" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://signal.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="clamav" data-cat="security" data-sub="فحص الملفات والروابط" data-level="متوسط" data-plat="لينكس|ماك|ويندوز" data-stars="7883" data-name="clamav" data-search="clamav clamav محرك مضاد فيروسات مفتوح المصدر يفحص الملفات والمجلدات من سطر الأوامر، ويحدّث قاعدة تواقيعه. فحص الملفات والروابط الخوادم والمستخدمون المتقدمون الذين يفحصون ملفات مشبوهة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">C</div><div><h3>ClamAV</h3><div class="sub">فحص الملفات والروابط</div></div></div>
+<p class="desc">محرك مضاد فيروسات مفتوح المصدر يفحص الملفات والمجلدات من سطر الأوامر، ويحدّث قاعدة تواقيعه.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-2.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">لينكس</span><span class="tag plat">ماك</span><span class="tag plat">ويندوز</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">7,883</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">clamav-1.5.5</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>الخوادم والمستخدمون المتقدمون الذين يفحصون ملفات مشبوهة.</p>
+<h4>خطوات التسطيب</h4><ol><li>على لينكس: sudo apt install clamav clamav-daemon (أو ما يوافق توزيعتك).</li><li>حدّث القاعدة: sudo freshclam</li><li>افحص مجلدًا: clamscan -r ~/Downloads</li><li>على ويندوز وماك راجع صفحة التنزيل في docs.clamav.net.</li></ol>
+<h4>المتطلبات</h4><p>مساحة وذاكرة كافية لقاعدة التواقيع (تختلف بين الإصدارات).</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>مفتوح ومعروف</li><li>مناسب للأتمتة</li><li>يحدّث التواقيع</li></ul></div><div><h4>العيوب</h4><ul><li>ليس حماية فورية على سطح المكتب</li><li>قد يفوّته برمجيات جديدة</li></ul></div></div>
+<h4>البدائل</h4><p>Microsoft Defender (مدمج في ويندوز)</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: Cisco-Talos/clamav</li><li>الرخصة: GPL-2.0</li><li>نجوم المستودع: 7,883 وآخر نشاط في المستودع: 2026-12-16 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: clamav-1.5.5</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/Cisco-Talos/clamav" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="yara" data-cat="security" data-sub="فحص الملفات والروابط" data-level="متقدم" data-plat="ويندوز|ماك|لينكس" data-stars="10119" data-name="yara" data-search="yara yara أداة لوصف وتطابق أنماط البرمجيات الخبيثة بقواعد نصية، تستخدم في التحليل والبحث. فحص الملفات والروابط محللو البرمجيات الخبيثة والباحثون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">Y</div><div><h3>YARA</h3><div class="sub">فحص الملفات والروابط</div></div></div>
+<p class="desc">أداة لوصف وتطابق أنماط البرمجيات الخبيثة بقواعد نصية، تستخدم في التحليل والبحث.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">BSD-3-Clause</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">10,119</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v4.6.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>محللو البرمجيات الخبيثة والباحثون.</p>
+<h4>خطوات التسطيب</h4><ol><li>ثبّت YARA من مدير الحزم أو من صفحة الإصدارات.</li><li>اكتب قاعدة في ملف rules.yar.</li><li>نفّذ: yara rules.yar مسار_الملف</li><li>راجع التوثيق الرسمي لتعلم كتابة القواعد.</li></ol>
+<h4>المتطلبات</h4><p>سطر أوامر.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>مرن وقوي</li><li>معيار صناعي</li></ul></div><div><h4>العيوب</h4><ul><li>يحتاج خبرة تحليلية</li></ul></div></div>
+<h4>البدائل</h4><p>ClamAV للفحص العام</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: VirusTotal/yara</li><li>الرخصة: BSD-3-Clause</li><li>نجوم المستودع: 10,119 وآخر نشاط في المستودع: 2026-12-05 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v4.6.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/VirusTotal/yara" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://virustotal.github.io/yara" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="dangerzone" data-cat="security" data-sub="فحص الملفات والروابط" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="5887" data-name="dangerzone" data-search="dangerzone dangerzone يحوّل مستندات مشبوهة (pdf وصور ومستندات مكتب) إلى pdf آمن عبر معالجتها داخل حاوية معزولة. فحص الملفات والروابط الصحفيون وكل من يستقبل ملفات من مصادر غير موثوقة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">D</div><div><h3>Dangerzone</h3><div class="sub">فحص الملفات والروابط</div></div></div>
+<p class="desc">يحوّل مستندات مشبوهة (PDF وصور ومستندات مكتب) إلى PDF آمن عبر معالجتها داخل حاوية معزولة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">AGPL-3.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">5,887</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v0.11.2</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>الصحفيون وكل من يستقبل ملفات من مصادر غير موثوقة.</p>
+<h4>خطوات التسطيب</h4><ol><li>افتح صفحة التثبيت في docs.dangerzone.rocks واختر نظامك (ماك، ويندوز، أوبونتو، دبيان، فيدورا وغيرها).</li><li>اتبع المتطلبات المذكورة هناك للمنصة التي تستخدمها.</li><li>اسحب الملف المشبوه إلى النافذة.</li><li>اختر Convert وستحصل على PDF نظيف.</li></ol>
+<h4>المتطلبات</h4><p>راجع صفحة المنصات المدعومة في التوثيق الرسمي.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>عزل حقيقي</li><li>من منظمة معروفة بحرية الصحافة</li></ul></div><div><h4>العيوب</h4><ul><li>أبطأ من الفتح المباشر</li></ul></div></div>
+<h4>البدائل</h4><p>فتح الملف داخل جهاز افتراضي</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: freedomofpress/dangerzone</li><li>الرخصة: AGPL-3.0</li><li>نجوم المستودع: 5,887 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v0.11.2</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/freedomofpress/dangerzone" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://dangerzone.rocks" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="lynis" data-cat="security" data-sub="فحص الملفات والروابط" data-level="متقدم" data-plat="لينكس|ماك" data-stars="16954" data-name="lynis" data-search="lynis lynis أداة تدقيق أمني لأنظمة لينكس وماك ويونكس، تفحص الإعدادات وتقترح تحسينات. فحص الملفات والروابط مديرو الأنظمة وكل من يريد تقوية خادمه.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">L</div><div><h3>Lynis</h3><div class="sub">فحص الملفات والروابط</div></div></div>
+<p class="desc">أداة تدقيق أمني لأنظمة لينكس وماك ويونكس، تفحص الإعدادات وتقترح تحسينات.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">لينكس</span><span class="tag plat">ماك</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">16,954</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">3.1.7</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>مديرو الأنظمة وكل من يريد تقوية خادمه.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّله من الحزم أو انسخ المستودع.</li><li>شغّل: sudo lynis audit system</li><li>اقرأ التحذيرات والاقتراحات في النهاية.</li><li>طبّق التغييرات واحدة واحدة مع تجربة.</li></ol>
+<h4>المتطلبات</h4><p>صلاحيات الإدارة.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>تقرير عملي</li><li>خفيف، شيفرة نصية</li></ul></div><div><h4>العيوب</h4><ul><li>لا يصلح الإعدادات تلقائيًا</li></ul></div></div>
+<h4>البدائل</h4><p>OpenSCAP</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: CISOfy/lynis</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 16,954 وآخر نشاط في المستودع: 2026-11-20 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 3.1.7</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/CISOfy/lynis" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://cisofy.com/lynis" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="trivy" data-cat="security" data-sub="فحص الملفات والروابط" data-level="متقدم" data-plat="ويندوز|ماك|لينكس" data-stars="41046" data-name="trivy" data-search="trivy trivy ماسح ثغرات وأسرار وإعدادات خاطئة في الحاويات والمستودعات وملفات البنية. فحص الملفات والروابط المطورون وفرق devops.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">T</div><div><h3>Trivy</h3><div class="sub">فحص الملفات والروابط</div></div></div>
+<p class="desc">ماسح ثغرات وأسرار وإعدادات خاطئة في الحاويات والمستودعات وملفات البنية.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">Apache-2.0</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">41,046</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v0.77.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المطورون وفرق DevOps.</p>
+<h4>خطوات التسطيب</h4><ol><li>على ماك: brew install trivy، أو حمّل الملف من الإصدارات على أي نظام.</li><li>افحص مجلدًا: trivy fs --scanners vuln,secret,misconfig myproject/</li><li>افحص صورة: trivy image اسم_الصورة</li><li>أضفه إلى خط التكامل المستمر.</li></ol>
+<h4>المتطلبات</h4><p>تنزيل قاعدة بيانات الثغرات عند أول تشغيل.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>شامل</li><li>مفتوح ومعروف</li></ul></div><div><h4>العيوب</h4><ul><li>قد يعطي نتائج كثيرة تحتاج فرزًا</li></ul></div></div>
+<h4>البدائل</h4><p>Grype</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: aquasecurity/trivy</li><li>الرخصة: Apache-2.0</li><li>نجوم المستودع: 41,046 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v0.77.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/aquasecurity/trivy" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://trivy.dev" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="gitleaks" data-cat="security" data-sub="فحص الملفات والروابط" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="31931" data-name="gitleaks" data-search="gitleaks gitleaks يفحص مستودعات git وملفاتك بحثًا عن كلمات مرور ومفاتيح api مسرّبة. فحص الملفات والروابط المطورون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">G</div><div><h3>Gitleaks</h3><div class="sub">فحص الملفات والروابط</div></div></div>
+<p class="desc">يفحص مستودعات Git وملفاتك بحثًا عن كلمات مرور ومفاتيح API مسرّبة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">31,931</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v8.30.1</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المطورون.</p>
+<h4>خطوات التسطيب</h4><ol><li>على ماك: brew install gitleaks أو حمّل الملف من الإصدارات.</li><li>داخل المستودع شغّل: gitleaks git -v</li><li>إذا وجد سرًّا فبدّله فورًا ولا تكتفِ بحذفه من الشيفرة.</li><li>أضفه كـ pre-commit hook.</li></ol>
+<h4>المتطلبات</h4><p>سطر أوامر.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>سريع</li><li>يمنع التسريب قبل الرفع</li></ul></div><div><h4>العيوب</h4><ul><li>قد ينتج إيجابيات كاذبة</li></ul></div></div>
+<h4>البدائل</h4><p>TruffleHog</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: gitleaks/gitleaks</li><li>الرخصة: MIT</li><li>نجوم المستودع: 31,931 وآخر نشاط في المستودع: 2026-12-09 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v8.30.1</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/gitleaks/gitleaks" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="ollama" data-cat="ai" data-sub="تشغيل النماذج محليًا" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="190632" data-name="ollama" data-search="ollama ollama يشغّل نماذج لغوية كبيرة على جهازك بأمر واحد، مع واجهة api محلية. بعد تنزيل النموذج يعمل بدون إنترنت. تشغيل النماذج محليًا من يريد أسهل طريق لنموذج محلي.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">O</div><div><h3>Ollama</h3><div class="sub">تشغيل النماذج محليًا</div></div></div>
+<p class="desc">يشغّل نماذج لغوية كبيرة على جهازك بأمر واحد، مع واجهة API محلية. بعد تنزيل النموذج يعمل بدون إنترنت.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">190,632</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v0.40.24</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد أسهل طريق لنموذج محلي.</p>
+<h4>خطوات التسطيب</h4><ol><li>على ويندوز شغّل في PowerShell: irm https://ollama.com/install.ps1 | iex</li><li>على ماك ولينكس شغّل: curl -fsSL https://ollama.com/install.sh | sh</li><li>اختر نموذجًا من مكتبة النماذج على ollama.com وشغّله بـ ollama run اسم_النموذج.</li><li>بعد اكتمال التنزيل افصل الإنترنت وجرّب، فيعمل محليًا.</li></ol>
+<h4>المتطلبات</h4><p>الرام: نماذج صغيرة (حوالي 3 إلى 8 مليار معامل) تعمل على 8 جيجابايت وأكثر. الأكبر يحتاج رام أو ذاكرة كرت أكبر.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>سهل جدًا</li><li>واجهة API محلية</li><li>مدرج في PrivacyGuides</li></ul></div><div><h4>العيوب</h4><ul><li>واجهة رسومية محدودة، استخدم Open WebUI أو غيره</li></ul></div></div>
+<h4>البدائل</h4><p>llama.cpp لمن يريد تحكمًا أعمق</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: ollama/ollama</li><li>الرخصة: MIT</li><li>نجوم المستودع: 190,632 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v0.40.24</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/ollama/ollama" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://ollama.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="llama-cpp" data-cat="ai" data-sub="تشغيل النماذج محليًا" data-level="متقدم" data-plat="ويندوز|ماك|لينكس" data-stars="139735" data-name="llama.cpp" data-search="llama.cpp llama.cpp محرك استدلال خفيف بلغة c/c++ يشغّل نماذج gguf على المعالج أو كرت الشاشة. هو الأساس الذي تقوم عليه أدوات كثيرة. تشغيل النماذج محليًا المتقدمون والمطورون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">L</div><div><h3>llama.cpp</h3><div class="sub">تشغيل النماذج محليًا</div></div></div>
+<p class="desc">محرك استدلال خفيف بلغة C/C++ يشغّل نماذج GGUF على المعالج أو كرت الشاشة. هو الأساس الذي تقوم عليه أدوات كثيرة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">139,735</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.2.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المتقدمون والمطورون.</p>
+<h4>خطوات التسطيب</h4><ol><li>راجع صفحة docs/install.md في المستودع لخيارات التثبيت: conda-forge وWinget وHomebrew وNix.</li><li>أو حمّل ملفات جاهزة من صفحة الإصدارات.</li><li>نزّل نموذجًا بصيغة GGUF من مصدر موثوق.</li><li>شغّل llama-cli أو llama-server مع مسار النموذج.</li></ol>
+<h4>المتطلبات</h4><p>تعتمد على حجم النموذج، النماذج المضغوطة (quantized) تقلل الرام المطلوبة.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>أداء ممتاز</li><li>يعمل بلا إنترنت</li><li>يدعم CUDA وVulkan وMetal</li></ul></div><div><h4>العيوب</h4><ul><li>أوامر كثيرة</li><li>بلا واجهة مريحة</li></ul></div></div>
+<h4>البدائل</h4><p>Ollama</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: ggml-org/llama.cpp</li><li>الرخصة: MIT</li><li>نجوم المستودع: 139,735 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.2.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="gpt4all" data-cat="ai" data-sub="تشغيل النماذج محليًا" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="77328" data-name="gpt4all" data-search="gpt4all gpt4all تطبيق دردشة محلي بواجهة رسومية، مع ميزة localdocs للأسئلة على ملفاتك. تشغيل النماذج محليًا المبتدئون الذين يريدون برنامجًا جاهزًا.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">G</div><div><h3>GPT4All</h3><div class="sub">تشغيل النماذج محليًا</div></div></div>
+<p class="desc">تطبيق دردشة محلي بواجهة رسومية، مع ميزة LocalDocs للأسئلة على ملفاتك.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">77,328</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v3.10.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المبتدئون الذين يريدون برنامجًا جاهزًا.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل المثبّت من gpt4all.io.</li><li>شغّل التطبيق وحمّل نموذجًا من قائمة النماذج.</li><li>ابدأ الدردشة، أو فعّل LocalDocs وحدد مجلد ملفاتك.</li></ol>
+<h4>المتطلبات</h4><p>رام 8 جيجابايت فأكثر للنماذج الصغيرة.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>واجهة سهلة</li><li>LocalDocs</li></ul></div><div><h4>العيوب</h4><ul><li>قلّ نشاط التطوير: آخر دفع للمستودع في مايو 2025</li></ul></div></div>
+<h4>البدائل</h4><p>Jan أو Ollama</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: nomic-ai/gpt4all</li><li>الرخصة: MIT</li><li>نجوم المستودع: 77,328 وآخر نشاط في المستودع: 2025-05-27 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v3.10.0</li></ul><p class="note">تنبيه: المشروع قليل الصيانة حاليًا.</p>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/nomic-ai/gpt4all" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://gpt4all.io" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="jan" data-cat="ai" data-sub="تشغيل النماذج محليًا" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="46738" data-name="jan" data-search="jan jan تطبيق سطح مكتب مفتوح المصدر للدردشة مع نماذج محلية، يدعم أيضًا الاتصال بخدمات خارجية عند الرغبة. تشغيل النماذج محليًا من يريد واجهة جميلة وتحكمًا في الخصوصية.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">J</div><div><h3>Jan</h3><div class="sub">تشغيل النماذج محليًا</div></div></div>
+<p class="desc">تطبيق سطح مكتب مفتوح المصدر للدردشة مع نماذج محلية، يدعم أيضًا الاتصال بخدمات خارجية عند الرغبة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">Apache-2.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">46,738</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v0.8.8</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد واجهة جميلة وتحكمًا في الخصوصية.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل المثبّت من jan.ai أو من صفحة الإصدارات.</li><li>افتح التطبيق وحمّل نموذجًا من Hub.</li><li>ابدأ المحادثة، ولا تفعّل مزودًا سحابيًا إن أردت الأوفلاين التام.</li></ol>
+<h4>المتطلبات</h4><p>رام 8 جيجابايت فأكثر.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>واجهة جميلة</li><li>رخصة Apache 2.0</li></ul></div><div><h4>العيوب</h4><ul><li>بعض الميزات تتغير بسرعة</li></ul></div></div>
+<h4>البدائل</h4><p>GPT4All</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: janhq/jan</li><li>الرخصة: Apache-2.0</li><li>نجوم المستودع: 46,738 وآخر نشاط في المستودع: 2026-11-23 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v0.8.8</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/janhq/jan" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://jan.ai" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="koboldcpp" data-cat="ai" data-sub="تشغيل النماذج محليًا" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="12567" data-name="koboldcpp" data-search="koboldcpp koboldcpp ملف تنفيذي واحد محمول مبني على llama.cpp، مع واجهة ويب. بدون تثبيت. تشغيل النماذج محليًا من يريد أداة محمولة تشغّل نماذج gguf بسرعة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">K</div><div><h3>KoboldCpp</h3><div class="sub">تشغيل النماذج محليًا</div></div></div>
+<p class="desc">ملف تنفيذي واحد محمول مبني على llama.cpp، مع واجهة ويب. بدون تثبيت.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">AGPL-3.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">12,567</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد أداة محمولة تشغّل نماذج GGUF بسرعة.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل الملف المناسب من صفحة الإصدارات الرسمية فقط. المشروع يحذّر من مواقع مقلدة، والموقع الرسمي koboldcpp.net.</li><li>شغّل الملف وسيفتح مشغّل رسومي.</li><li>اختر ملف نموذج GGUF وانقر Launch.</li><li>افتح عنوان الواجهة المحلية في المتصفح.</li></ol>
+<h4>المتطلبات</h4><p>يعمل على المعالج أو كرت الشاشة حسب الإعداد.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>محمول</li><li>ملف واحد</li><li>مذكور في PrivacyGuides</li></ul></div><div><h4>العيوب</h4><ul><li>الخيارات كثيرة</li></ul></div></div>
+<h4>البدائل</h4><p>Ollama</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: LostRuins/koboldcpp</li><li>الرخصة: AGPL-3.0</li><li>نجوم المستودع: 12,567 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>مذكورة في صفحات PrivacyGuides (تحققنا من الاسم في صفحة الأدوات أو الذكاء الاصطناعي)</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/LostRuins/koboldcpp" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://koboldcpp.net" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="localai" data-cat="ai" data-sub="تشغيل النماذج محليًا" data-level="متقدم" data-plat="لينكس|ماك|ويندوز" data-stars="50950" data-name="localai" data-search="localai localai خادم يوفّر واجهة متوافقة مع openai api لتشغيل نماذج نصية وصوتية وصور على جهازك. تشغيل النماذج محليًا المطورون الذين يريدون بديلًا محليًا لـ api.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">L</div><div><h3>LocalAI</h3><div class="sub">تشغيل النماذج محليًا</div></div></div>
+<p class="desc">خادم يوفّر واجهة متوافقة مع OpenAI API لتشغيل نماذج نصية وصوتية وصور على جهازك.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">لينكس</span><span class="tag plat">ماك</span><span class="tag plat">ويندوز</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">50,950</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v5.2.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المطورون الذين يريدون بديلًا محليًا لـ API.</p>
+<h4>خطوات التسطيب</h4><ol><li>اتبع صفحة التثبيت الرسمية على localai.io (سكربت أو Docker).</li><li>مثال Docker من README الرسمي: docker run -ti --name local-ai -p 8080:8080 localai/localai:latest ، راجع وسم الصورة المناسب لكرت الشاشة.</li><li>افتح http://localhost:8080 وحمّل نموذجًا.</li></ol>
+<h4>المتطلبات</h4><p>Docker يُفضّل. الرام والكرت حسب النماذج.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>توافق مع OpenAI API</li><li>يدعم أنواع نماذج متعددة</li></ul></div><div><h4>العيوب</h4><ul><li>إعداد أعقد</li></ul></div></div>
+<h4>البدائل</h4><p>Ollama</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: mudler/LocalAI</li><li>الرخصة: MIT</li><li>نجوم المستودع: 50,950 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v5.2.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/mudler/LocalAI" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://localai.io" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="anythingllm" data-cat="ai" data-sub="واجهات وملفاتك" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="69386" data-name="anythingllm" data-search="anythingllm anythingllm تطبيق شامل للتحدث مع مستنداتك باستخدام نماذج محلية أو خارجية مع قاعدة متجهات مدمجة. واجهات وملفاتك من يريد مساعدًا على ملفاته الخاصة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">A</div><div><h3>AnythingLLM</h3><div class="sub">واجهات وملفاتك</div></div></div>
+<p class="desc">تطبيق شامل للتحدث مع مستنداتك باستخدام نماذج محلية أو خارجية مع قاعدة متجهات مدمجة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">69,386</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.21.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يريد مساعدًا على ملفاته الخاصة.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل نسخة سطح المكتب من anythingllm.com.</li><li>اختر مزود النموذج المحلي (مثل Ollama) أثناء الإعداد.</li><li>أنشئ مساحة عمل وارفع ملفاتك.</li><li>اسأل عن محتواها.</li></ol>
+<h4>المتطلبات</h4><p>رام 8 جيجابايت فأكثر مع النموذج.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>رخصة MIT</li><li>يدعم ملفات كثيرة</li></ul></div><div><h4>العيوب</h4><ul><li>يحتاج نموذجًا محليًا منفصلًا للأوفلاين التام</li></ul></div></div>
+<h4>البدائل</h4><p>PrivateGPT</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: Mintplex-Labs/anything-llm</li><li>الرخصة: MIT</li><li>نجوم المستودع: 69,386 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.21.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/Mintplex-Labs/anything-llm" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://anythingllm.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="text-generation-webui" data-cat="ai" data-sub="واجهات وملفاتك" data-level="متقدم" data-plat="ويندوز|ماك|لينكس" data-stars="47771" data-name="text-generation-webui" data-search="text-generation-webui text-generation-webui واجهة ويب غنية بالإعدادات لتشغيل النماذج المحلية وتجربة طرق التحميل المختلفة. واجهات وملفاتك المتقدمون الذين يجربون نماذج كثيرة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">T</div><div><h3>text-generation-webui</h3><div class="sub">واجهات وملفاتك</div></div></div>
+<p class="desc">واجهة ويب غنية بالإعدادات لتشغيل النماذج المحلية وتجربة طرق التحميل المختلفة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">AGPL-3.0</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">47,771</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v4.9</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المتقدمون الذين يجربون نماذج كثيرة.</p>
+<h4>خطوات التسطيب</h4><ol><li>افتح صفحة المستودع واتبع قسم Installation في README.</li><li>نزّل نموذجًا من مصدر موثوق.</li><li>شغّل الواجهة المحلية وحمّل النموذج.</li></ol>
+<h4>المتطلبات</h4><p>تعتمد على النموذج.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>مرونة كبيرة</li><li>دعم لطرق تحميل متعددة</li></ul></div><div><h4>العيوب</h4><ul><li>إعداد يدوي ومعقد</li></ul></div></div>
+<h4>البدائل</h4><p>KoboldCpp</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: oobabooga/textgen</li><li>الرخصة: AGPL-3.0</li><li>نجوم المستودع: 47,771 وآخر نشاط في المستودع: 2026-08-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v4.9</li></ul><p class="note">المستودع نُقل اسمه إلى textgen، والأرقام للاسم الحالي.</p>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/oobabooga/textgen" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="privategpt" data-cat="ai" data-sub="واجهات وملفاتك" data-level="متقدم" data-plat="لينكس|ماك|ويندوز" data-stars="57683" data-name="privategpt" data-search="privategpt privategpt مشروع للأسئلة على مستنداتك محليًا بدون إرسالها لجهة خارجية. واجهات وملفاتك المطورون وفرق صغيرة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">P</div><div><h3>PrivateGPT</h3><div class="sub">واجهات وملفاتك</div></div></div>
+<p class="desc">مشروع للأسئلة على مستنداتك محليًا بدون إرسالها لجهة خارجية.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">Apache-2.0</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">لينكس</span><span class="tag plat">ماك</span><span class="tag plat">ويندوز</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">57,683</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.0.1</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المطورون وفرق صغيرة.</p>
+<h4>خطوات التسطيب</h4><ol><li>اتبع التوثيق الرسمي في المستودع لتثبيت المتطلبات.</li><li>اختر نموذجًا محليًا وشغّل الخادم.</li><li>ارفع مستنداتك واسأل عنها.</li></ol>
+<h4>المتطلبات</h4><p>بيئة Python ونماذج محلية.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>تركيز على الخصوصية</li><li>Apache 2.0</li></ul></div><div><h4>العيوب</h4><ul><li>يحتاج خبرة</li></ul></div></div>
+<h4>البدائل</h4><p>AnythingLLM</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: zylon-ai/private-gpt</li><li>الرخصة: Apache-2.0</li><li>نجوم المستودع: 57,683 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.0.1</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/zylon-ai/private-gpt" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="whisper-cpp" data-cat="ai" data-sub="الصوت والصورة والترجمة" data-level="متوسط" data-plat="ويندوز|ماك|لينكس|أندرويد" data-stars="56234" data-name="whisper.cpp" data-search="whisper.cpp whisper.cpp تفريغ الكلام إلى نص محليًا عبر نماذج whisper، بدون إنترنت. الصوت والصورة والترجمة من يفرّغ اجتماعات ومقابلات.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">W</div><div><h3>whisper.cpp</h3><div class="sub">الصوت والصورة والترجمة</div></div></div>
+<p class="desc">تفريغ الكلام إلى نص محليًا عبر نماذج Whisper، بدون إنترنت.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span><span class="tag plat">أندرويد</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">56,234</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.9.6</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يفرّغ اجتماعات ومقابلات.</p>
+<h4>خطوات التسطيب</h4><ol><li>انسخ المستودع بـ git clone ثم ادخل المجلد.</li><li>نزّل نموذجًا: sh ./models/download-ggml-model.sh base.en</li><li>ابنِ المشروع: cmake -B build ثم cmake --build build -j --config Release</li><li>شغّل: ./build/bin/whisper-cli -f samples/jfk.wav</li></ol>
+<h4>المتطلبات</h4><p>حسب حجم النموذج، النماذج الصغيرة تعمل على رام قليلة.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>سريع على المعالج</li><li>بلا إنترنت</li></ul></div><div><h4>العيوب</h4><ul><li>يحتاج بناءً من المصدر</li></ul></div></div>
+<h4>البدائل</h4><p>faster-whisper</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: ggml-org/whisper.cpp</li><li>الرخصة: MIT</li><li>نجوم المستودع: 56,234 وآخر نشاط في المستودع: 2026-12-11 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.9.6</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/ggml-org/whisper.cpp" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="faster-whisper" data-cat="ai" data-sub="الصوت والصورة والترجمة" data-level="متقدم" data-plat="ويندوز|ماك|لينكس" data-stars="27604" data-name="faster-whisper" data-search="faster-whisper faster-whisper تنفيذ أسرع لـ whisper في بايثون، بذاكرة أقل. الصوت والصورة والترجمة مطورو بايثون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">F</div><div><h3>faster-whisper</h3><div class="sub">الصوت والصورة والترجمة</div></div></div>
+<p class="desc">تنفيذ أسرع لـ Whisper في بايثون، بذاكرة أقل.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">27,604</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.2.1</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>مطورو بايثون.</p>
+<h4>خطوات التسطيب</h4><ol><li>ثبّت بايثون.</li><li>نفّذ: pip install faster-whisper</li><li>استورد WhisperModel في سكربتك وفق مثال README.</li><li>عند أول تشغيل يُنزَّل النموذج ثم يعمل محليًا.</li></ol>
+<h4>المتطلبات</h4><p>يعمل على المعالج أو CUDA.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>أسرع وأخف</li><li>MIT</li></ul></div><div><h4>العيوب</h4><ul><li>بدون واجهة رسومية</li></ul></div></div>
+<h4>البدائل</h4><p>whisper.cpp</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: SYSTRAN/faster-whisper</li><li>الرخصة: MIT</li><li>نجوم المستودع: 27,604 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.2.1</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/SYSTRAN/faster-whisper" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="comfyui" data-cat="ai" data-sub="الصوت والصورة والترجمة" data-level="متقدم" data-plat="ويندوز|ماك|لينكس" data-stars="151917" data-name="comfyui" data-search="comfyui comfyui واجهة عقد لتوليد الصور والفيديو بالذكاء الاصطناعي محليًا، بتحكم كامل في خط العمل. الصوت والصورة والترجمة المصممون والمتقدمون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">C</div><div><h3>ComfyUI</h3><div class="sub">الصوت والصورة والترجمة</div></div></div>
+<p class="desc">واجهة عقد لتوليد الصور والفيديو بالذكاء الاصطناعي محليًا، بتحكم كامل في خط العمل.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv3">متقدم</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">151,917</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v0.49.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المصممون والمتقدمون.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل Comfy Desktop من comfy.org/download (ويندوز وماك).</li><li>أو استخدم النسخة المحمولة لويندوز من صفحة الإصدارات.</li><li>للتثبيت اليدوي: pip install -r requirements.txt ثم python main.py</li><li>نزّل ملف نموذج صور وضعه في مجلد models/checkpoints.</li></ol>
+<h4>المتطلبات</h4><p>كرت شاشة مخصص مفيد جدًا، ذاكرة فيديو 6 جيجابايت فأكثر عمليًا.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>مرونة كبيرة</li><li>مجتمع ضخم</li></ul></div><div><h4>العيوب</h4><ul><li>منحنى تعلم حاد</li></ul></div></div>
+<h4>البدائل</h4><p>InvokeAI</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: Comfy-Org/ComfyUI</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 151,917 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v0.49.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/Comfy-Org/ComfyUI" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://www.comfy.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="invokeai" data-cat="ai" data-sub="الصوت والصورة والترجمة" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="29382" data-name="invokeai" data-search="invokeai invokeai منصة لتوليد الصور بالذكاء الاصطناعي بواجهة مصممة للإنتاج وطبقات. الصوت والصورة والترجمة المصممون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">I</div><div><h3>InvokeAI</h3><div class="sub">الصوت والصورة والترجمة</div></div></div>
+<p class="desc">منصة لتوليد الصور بالذكاء الاصطناعي بواجهة مصممة للإنتاج وطبقات.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">Apache-2.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">29,382</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v7.0.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المصممون.</p>
+<h4>خطوات التسطيب</h4><ol><li>افتح invoke.ai/download وحمّل Invoke Launcher لنظامك.</li><li>شغّل المشغّل ليثبّت Invoke ويحدّثه.</li><li>حمّل نموذج صور من داخل التطبيق.</li></ol>
+<h4>المتطلبات</h4><p>كرت شاشة مخصص موصى به.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>واجهة منظمة</li><li>Apache 2.0</li></ul></div><div><h4>العيوب</h4><ul><li>يستهلك مساحة كبيرة</li></ul></div></div>
+<h4>البدائل</h4><p>ComfyUI</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: invoke-ai/InvokeAI</li><li>الرخصة: Apache-2.0</li><li>نجوم المستودع: 29,382 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v7.0.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/invoke-ai/InvokeAI" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="tesseract" data-cat="ai" data-sub="الصوت والصورة والترجمة" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="77969" data-name="tesseract" data-search="tesseract ocr tesseract محرك التعرف الضوئي على الحروف يستخرج النص من الصور وملفات pdf الممسوحة، ويدعم العربية بحزمة لغة. الصوت والصورة والترجمة من يحول مستندات ممسوحة إلى نص.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">T</div><div><h3>Tesseract OCR</h3><div class="sub">الصوت والصورة والترجمة</div></div></div>
+<p class="desc">محرك التعرف الضوئي على الحروف يستخرج النص من الصور وملفات PDF الممسوحة، ويدعم العربية بحزمة لغة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">Apache-2.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">77,969</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">5.5.5</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يحول مستندات ممسوحة إلى نص.</p>
+<h4>خطوات التسطيب</h4><ol><li>على لينكس: sudo apt install tesseract-ocr tesseract-ocr-ara</li><li>على ماك وويندوز راجع صفحة التثبيت في التوثيق الرسمي.</li><li>شغّل: tesseract image.png output -l ara</li></ol>
+<h4>المتطلبات</h4><p>سطر أوامر.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>يدعم العربية</li><li>Apache 2.0</li></ul></div><div><h4>العيوب</h4><ul><li>دقة تتأثر بجودة الصورة</li></ul></div></div>
+<h4>البدائل</h4><p>EasyOCR</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: tesseract-ocr/tesseract</li><li>الرخصة: Apache-2.0</li><li>نجوم المستودع: 77,969 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 5.5.5</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/tesseract-ocr/tesseract" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://tesseract-ocr.github.io" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="argos-translate" data-cat="ai" data-sub="الصوت والصورة والترجمة" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="6736" data-name="argos translate" data-search="argos translate argos translate ترجمة آلية محلية بلا إنترنت بعد تنزيل حزم اللغات. الصوت والصورة والترجمة من يترجم نصوصًا خاصة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">A</div><div><h3>Argos Translate</h3><div class="sub">الصوت والصورة والترجمة</div></div></div>
+<p class="desc">ترجمة آلية محلية بلا إنترنت بعد تنزيل حزم اللغات.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">6,736</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.4.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>من يترجم نصوصًا خاصة.</p>
+<h4>خطوات التسطيب</h4><ol><li>ثبّت بايثون.</li><li>نفّذ: pip install argostranslate</li><li>نزّل حزمة اللغتين من المدير في التطبيق أو بالكود.</li><li>ترجم نصك محليًا.</li></ol>
+<h4>المتطلبات</h4><p>حزم اللغات بحجم عشرات الميجابايت.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>بلا إنترنت</li><li>MIT</li></ul></div><div><h4>العيوب</h4><ul><li>جودة أقل من الخدمات السحابية الكبيرة</li></ul></div></div>
+<h4>البدائل</h4><p>LibreTranslate</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: argosopentech/argos-translate</li><li>الرخصة: MIT</li><li>نجوم المستودع: 6,736 وآخر نشاط في المستودع: 2026-11-28 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.4.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/argosopentech/argos-translate" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="vscodium" data-cat="oss" data-sub="التطوير" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="34554" data-name="vscodium" data-search="vscodium vscodium إصدار مبني من شيفرة vs code مفتوحة بدون تتبع وبدون شعارات مايكروسوفت. التطوير المطورون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">V</div><div><h3>VSCodium</h3><div class="sub">التطوير</div></div></div>
+<p class="desc">إصدار مبني من شيفرة VS Code مفتوحة بدون تتبع وبدون شعارات مايكروسوفت.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">34,554</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">1.143.17232</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المطورون.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل المثبّت من vscodium.com أو من الإصدارات.</li><li>ثبّته وافتحه.</li><li>ثبّت الإضافات من سوق Open VSX.</li></ol>
+<h4>المتطلبات</h4><p>حاسوب عادي.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>بدون تتبع مدمج</li><li>MIT</li></ul></div><div><h4>العيوب</h4><ul><li>بعض إضافات مايكروسوفت الحصرية غير متاحة</li></ul></div></div>
+<h4>البدائل</h4><p>VS Code</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: VSCodium/vscodium</li><li>الرخصة: MIT</li><li>نجوم المستودع: 34,554 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 1.143.17232</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/VSCodium/vscodium" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://vscodium.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="notepad" data-cat="oss" data-sub="إنتاجية" data-level="مبتدئ" data-plat="ويندوز" data-stars="30187" data-name="notepad++" data-search="notepad++ notepad++ محرر نصوص وشيفرات سريع لويندوز مع ألوان للصياغة وإضافات. إنتاجية كل من يحرر نصوصًا.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">N</div><div><h3>Notepad++</h3><div class="sub">إنتاجية</div></div></div>
+<p class="desc">محرر نصوص وشيفرات سريع لويندوز مع ألوان للصياغة وإضافات.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL (راجع COPYING)</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">30,187</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v8.9.9.1</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>كل من يحرر نصوصًا.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل المثبّت من notepad-plus-plus.org.</li><li>شغّله ثم اتبع المعالج.</li><li>من قائمة Plugins افتح Plugins Admin لإضافة ما يلزم.</li></ol>
+<h4>المتطلبات</h4><p>ويندوز.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>خفيف</li><li>إضافات كثيرة</li></ul></div><div><h4>العيوب</h4><ul><li>ويندوز فقط</li></ul></div></div>
+<h4>البدائل</h4><p>VSCodium</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: notepad-plus-plus/notepad-plus-plus</li><li>الرخصة: GPL (راجع COPYING)</li><li>نجوم المستودع: 30,187 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v8.9.9.1</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/notepad-plus-plus/notepad-plus-plus" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://notepad-plus-plus.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="logseq" data-cat="oss" data-sub="إنتاجية" data-level="متوسط" data-plat="ويندوز|ماك|لينكس|أندرويد|iOS" data-stars="45935" data-name="logseq" data-search="logseq logseq تدوين ملاحظات بالمخطط والروابط المتبادلة، تخزّن ملفاتك محليًا. إنتاجية الباحثون والطلاب.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">L</div><div><h3>Logseq</h3><div class="sub">إنتاجية</div></div></div>
+<p class="desc">تدوين ملاحظات بالمخطط والروابط المتبادلة، تخزّن ملفاتك محليًا.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">AGPL-3.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span><span class="tag plat">أندرويد</span><span class="tag plat">iOS</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">45,935</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">2.0.4</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>الباحثون والطلاب.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل التطبيق من logseq.com.</li><li>أنشئ مجلدًا محليًا ليكون الرسم البياني.</li><li>ابدأ بصفحة اليوم واربط الملاحظات بـ [[]].</li></ol>
+<h4>المتطلبات</h4><p>عادي.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>ملفات محلية</li><li>AGPL-3.0</li></ul></div><div><h4>العيوب</h4><ul><li>منحنى تعلم</li></ul></div></div>
+<h4>البدائل</h4><p>Obsidian (مغلق المصدر)</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: logseq/logseq</li><li>الرخصة: AGPL-3.0</li><li>نجوم المستودع: 45,935 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 2.0.4</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/logseq/logseq" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://logseq.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="calibre" data-cat="oss" data-sub="إنتاجية" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="26785" data-name="calibre" data-search="calibre calibre إدارة مكتبة الكتب الإلكترونية وتحويل صيغها وإرسالها للأجهزة. إنتاجية قراء الكتب الإلكترونية.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">C</div><div><h3>Calibre</h3><div class="sub">إنتاجية</div></div></div>
+<p class="desc">إدارة مكتبة الكتب الإلكترونية وتحويل صيغها وإرسالها للأجهزة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">26,785</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v9.21.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>قراء الكتب الإلكترونية.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل المثبّت من calibre-ebook.com.</li><li>اتبع المعالج.</li><li>أضف كتبك وحوّل الصيغ من زر Convert.</li></ol>
+<h4>المتطلبات</h4><p>عادي.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>قوي</li><li>تحويل صيغ</li></ul></div><div><h4>العيوب</h4><ul><li>الواجهة تقليدية</li></ul></div></div>
+<h4>البدائل</h4><p>Koodo Reader</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: kovidgoyal/calibre</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 26,785 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v9.21.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/kovidgoyal/calibre" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://calibre-ebook.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="penpot" data-cat="oss" data-sub="التصميم" data-level="متوسط" data-plat="المتصفح|لينكس" data-stars="63602" data-name="penpot" data-search="penpot penpot منصة تصميم وتعاون مفتوحة المصدر تعتمد معايير الويب. التصميم مصممو الواجهات.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">P</div><div><h3>Penpot</h3><div class="sub">التصميم</div></div></div>
+<p class="desc">منصة تصميم وتعاون مفتوحة المصدر تعتمد معايير الويب.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MPL-2.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">المتصفح</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">63,602</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">2.20.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>مصممو الواجهات.</p>
+<h4>خطوات التسطيب</h4><ol><li>ادخل penpot.app أو شغّل نسخة ذاتية الاستضافة بحسب توثيق Penpot.</li><li>أنشئ مشروعًا وارسم واجهتك.</li><li>شارك الملف مع الفريق.</li></ol>
+<h4>المتطلبات</h4><p>متصفح حديث.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>مفتوح المصدر</li><li>يدعم التعاون</li></ul></div><div><h4>العيوب</h4><ul><li>أقل نضجًا من Figma</li></ul></div></div>
+<h4>البدائل</h4><p>Figma (مغلق)</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: penpot/penpot</li><li>الرخصة: MPL-2.0</li><li>نجوم المستودع: 63,602 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 2.20.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/penpot/penpot" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://penpot.app" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="excalidraw" data-cat="oss" data-sub="التصميم" data-level="مبتدئ" data-plat="المتصفح" data-stars="137641" data-name="excalidraw" data-search="excalidraw excalidraw لوحة رسم بخط يد للرسوم التوضيحية والمخططات، يمكن استضافتها محليًا. التصميم الجميع.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">E</div><div><h3>Excalidraw</h3><div class="sub">التصميم</div></div></div>
+<p class="desc">لوحة رسم بخط يد للرسوم التوضيحية والمخططات، يمكن استضافتها محليًا.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">MIT</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">المتصفح</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">137,641</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v0.18.1</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>الجميع.</p>
+<h4>خطوات التسطيب</h4><ol><li>افتح excalidraw.com.</li><li>ارسم مخططك.</li><li>صدّره PNG أو SVG.</li></ol>
+<h4>المتطلبات</h4><p>متصفح.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>سهل</li><li>MIT</li></ul></div><div><h4>العيوب</h4><ul><li>مخططات بسيطة</li></ul></div></div>
+<h4>البدائل</h4><p>draw.io</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: excalidraw/excalidraw</li><li>الرخصة: MIT</li><li>نجوم المستودع: 137,641 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v0.18.1</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/excalidraw/excalidraw" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://excalidraw.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="obs-studio" data-cat="oss" data-sub="الوسائط" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="81169" data-name="obs studio" data-search="obs studio obs studio تسجيل شاشة وبث مباشر بمشاهد ومصادر متعددة. الوسائط صنّاع المحتوى والمدرسون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">O</div><div><h3>OBS Studio</h3><div class="sub">الوسائط</div></div></div>
+<p class="desc">تسجيل شاشة وبث مباشر بمشاهد ومصادر متعددة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-2.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">81,169</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">33.0.3</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>صنّاع المحتوى والمدرسون.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل المثبّت من obsproject.com.</li><li>شغّله واتبع معالج الإعداد التلقائي.</li><li>أضف مصدر Display Capture ثم اضغط Start Recording.</li></ol>
+<h4>المتطلبات</h4><p>كرت شاشة جيد يفيد.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>قوي</li><li>مجاني</li></ul></div><div><h4>العيوب</h4><ul><li>واجهة معقدة قليلًا</li></ul></div></div>
+<h4>البدائل</h4><p>ShareX للتسجيل البسيط</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: obsproject/obs-studio</li><li>الرخصة: GPL-2.0</li><li>نجوم المستودع: 81,169 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 33.0.3</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/obsproject/obs-studio" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://obsproject.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="audacity" data-cat="oss" data-sub="الوسائط" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="19370" data-name="audacity" data-search="audacity audacity تحرير الصوت وتسجيله ومعالجته. الوسائط المونتيرون والبودكاست.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">A</div><div><h3>Audacity</h3><div class="sub">الوسائط</div></div></div>
+<p class="desc">تحرير الصوت وتسجيله ومعالجته.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0 (مع بعض الملفات بـ GPL-2.0)</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">19,370</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">Audacity-4.0.2</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المونتيرون والبودكاست.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل المثبّت من audacityteam.org.</li><li>اتبع المعالج.</li><li>افتح ملف صوت أو سجّل جديدًا.</li></ol>
+<h4>المتطلبات</h4><p>عادي.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>أدوات صوت واسعة</li><li>مجاني</li></ul></div><div><h4>العيوب</h4><ul><li>تحرير غير مدمّر محدود</li></ul></div></div>
+<h4>البدائل</h4><p>Ocenaudio</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: audacity/audacity</li><li>الرخصة: GPL-3.0 (مع بعض الملفات بـ GPL-2.0)</li><li>نجوم المستودع: 19,370 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: Audacity-4.0.2</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/audacity/audacity" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://audacityteam.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="handbrake" data-cat="oss" data-sub="الوسائط" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="25433" data-name="handbrake" data-search="handbrake handbrake تحويل الفيديو بين الصيغ وضغطه. الوسائط كل من يحول فيديو.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">H</div><div><h3>HandBrake</h3><div class="sub">الوسائط</div></div></div>
+<p class="desc">تحويل الفيديو بين الصيغ وضغطه.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-2.0 (راجع COPYING)</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">25,433</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">1.11.2</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>كل من يحول فيديو.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل من handbrake.fr.</li><li>اختر ملف المصدر ثم Preset.</li><li>اضغط Start Encode.</li></ol>
+<h4>المتطلبات</h4><p>معالج جيد يسرّع.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>مجاني</li><li>إعدادات جاهزة</li></ul></div><div><h4>العيوب</h4><ul><li>بلا تحرير فيديو</li></ul></div></div>
+<h4>البدائل</h4><p>FFmpeg</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: HandBrake/HandBrake</li><li>الرخصة: GPL-2.0 (راجع COPYING)</li><li>نجوم المستودع: 25,433 وآخر نشاط في المستودع: 2026-12-18 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 1.11.2</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/HandBrake/HandBrake" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://handbrake.fr" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="yt-dlp" data-cat="oss" data-sub="الوسائط" data-level="متوسط" data-plat="ويندوز|ماك|لينكس" data-stars="216501" data-name="yt-dlp" data-search="yt-dlp yt-dlp أداة سطر أوامر لتنزيل الفيديو والصوت من مواقع كثيرة. استخدمها بما يوافق شروط المواقع وحقوق المحتوى. الوسائط المتقدمون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">Y</div><div><h3>yt-dlp</h3><div class="sub">الوسائط</div></div></div>
+<p class="desc">أداة سطر أوامر لتنزيل الفيديو والصوت من مواقع كثيرة. استخدمها بما يوافق شروط المواقع وحقوق المحتوى.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">Unlicense</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">216,501</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">2026.12.12</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>المتقدمون.</p>
+<h4>خطوات التسطيب</h4><ol><li>ثبّتها: pip install -U yt-dlp أو حمّل الملف من الإصدارات.</li><li>شغّل: yt-dlp رابط_الفيديو</li><li>حدّث الأداة بانتظام: yt-dlp -U</li></ol>
+<h4>المتطلبات</h4><p>ffmpeg يفيد لدمج المسارات.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>تحديث متكرر</li><li>Unlicense</li></ul></div><div><h4>العيوب</h4><ul><li>سطر أوامر فقط</li></ul></div></div>
+<h4>البدائل</h4><p>youtube-dl (أقدم)</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: yt-dlp/yt-dlp</li><li>الرخصة: Unlicense</li><li>نجوم المستودع: 216,501 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: 2026.12.12</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a></div>
+</article>
+<article class="card" id="localsend" data-cat="oss" data-sub="أدوات عامة" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس|أندرويد|iOS" data-stars="104711" data-name="localsend" data-search="localsend localsend إرسال ملفات بين الأجهزة في نفس الشبكة بدون إنترنت وبتشفير. أدوات عامة كل من ينقل ملفات بين هاتف وحاسوب.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">L</div><div><h3>LocalSend</h3><div class="sub">أدوات عامة</div></div></div>
+<p class="desc">إرسال ملفات بين الأجهزة في نفس الشبكة بدون إنترنت وبتشفير.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">Apache-2.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span><span class="tag plat">أندرويد</span><span class="tag plat">iOS</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">104,711</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.19.1</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>كل من ينقل ملفات بين هاتف وحاسوب.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل التطبيق من localsend.org.</li><li>ثبّته على الجهازين.</li><li>اتصل بنفس الشبكة المحلية.</li><li>اختر الجهاز وأرسل الملف.</li></ol>
+<h4>المتطلبات</h4><p>نفس الشبكة.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>سهل</li><li>بدون إنترنت</li></ul></div><div><h4>العيوب</h4><ul><li>يحتاج شبكة واحدة</li></ul></div></div>
+<h4>البدائل</h4><p>KDE Connect</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: localsend/localsend</li><li>الرخصة: Apache-2.0</li><li>نجوم المستودع: 104,711 وآخر نشاط في المستودع: 2026-12-14 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.19.1</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/localsend/localsend" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://localsend.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="flameshot" data-cat="oss" data-sub="أدوات عامة" data-level="مبتدئ" data-plat="ويندوز|ماك|لينكس" data-stars="31941" data-name="flameshot" data-search="flameshot flameshot لقطات شاشة مع أدوات تعليق مباشرة. أدوات عامة كل مستخدم.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">F</div><div><h3>Flameshot</h3><div class="sub">أدوات عامة</div></div></div>
+<p class="desc">لقطات شاشة مع أدوات تعليق مباشرة.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv1">مبتدئ</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">ماك</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">31,941</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v15.0.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>كل مستخدم.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل من flameshot.org.</li><li>ثبّته وشغّله.</li><li>اضغط الاختصار والتقط المنطقة وعلّق عليها.</li></ol>
+<h4>المتطلبات</h4><p>عادي.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>أدوات تعليق</li><li>GPL-3.0</li></ul></div><div><h4>العيوب</h4><ul><li>لا تسجيل فيديو</li></ul></div></div>
+<h4>البدائل</h4><p>ShareX</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: flameshot-org/flameshot</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 31,941 وآخر نشاط في المستودع: 2026-12-16 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v15.0.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/flameshot-org/flameshot" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://flameshot.org" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="sharex" data-cat="oss" data-sub="أدوات عامة" data-level="متوسط" data-plat="ويندوز" data-stars="42385" data-name="sharex" data-search="sharex sharex لقطات شاشة وتسجيل مع إجراءات تلقائية بعد الالتقاط، لويندوز. أدوات عامة مستخدمو ويندوز المتقدمون.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">S</div><div><h3>ShareX</h3><div class="sub">أدوات عامة</div></div></div>
+<p class="desc">لقطات شاشة وتسجيل مع إجراءات تلقائية بعد الالتقاط، لويندوز.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">42,385</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v22.5.0</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>مستخدمو ويندوز المتقدمون.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل من getsharex.com أو من الإصدارات.</li><li>ثبّته.</li><li>اضبط وجهة الحفظ وخيارات ما بعد الالتقاط.</li></ol>
+<h4>المتطلبات</h4><p>ويندوز.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>قوي</li><li>GPL-3.0</li></ul></div><div><h4>العيوب</h4><ul><li>قد يرفع إلى وجهات خارجية إن فعّلتها، راجع الإعدادات</li></ul></div></div>
+<h4>البدائل</h4><p>Flameshot</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: ShareX/ShareX</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 42,385 وآخر نشاط في المستودع: 2026-12-12 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v22.5.0</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/ShareX/ShareX" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://getsharex.com" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="rufus" data-cat="oss" data-sub="أدوات عامة" data-level="متوسط" data-plat="ويندوز" data-stars="38734" data-name="rufus" data-search="rufus rufus إنشاء فلاشة إقلاع من ملف iso لتثبيت ويندوز أو لينكس. أدوات عامة كل من يثبّت نظامًا.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">R</div><div><h3>Rufus</h3><div class="sub">أدوات عامة</div></div></div>
+<p class="desc">إنشاء فلاشة إقلاع من ملف ISO لتثبيت ويندوز أو لينكس.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">38,734</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v4.16</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>كل من يثبّت نظامًا.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل الملف التنفيذي من rufus.ie.</li><li>اختر الفلاشة وملف ISO.</li><li>اضغط Start وأكّد أن الفلاشة سيُمسح محتواها.</li></ol>
+<h4>المتطلبات</h4><p>ويندوز، فلاشة 8 جيجابايت فأكثر.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>سريع</li><li>لا يحتاج تثبيت</li></ul></div><div><h4>العيوب</h4><ul><li>ويندوز فقط</li></ul></div></div>
+<h4>البدائل</h4><p>Ventoy</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: pbatard/rufus</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 38,734 وآخر نشاط في المستودع: 2026-12-17 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v4.16</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/pbatard/rufus" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://rufus.ie" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+<article class="card" id="ventoy" data-cat="oss" data-sub="أدوات عامة" data-level="متوسط" data-plat="ويندوز|لينكس" data-stars="82080" data-name="ventoy" data-search="ventoy ventoy يجعل فلاشة واحدة تقلع من عدة ملفات iso بمجرد نسخها. أدوات عامة فنيو الصيانة.">
+<div class="card-h"><div class="logo-ph" aria-hidden="true">V</div><div><h3>Ventoy</h3><div class="sub">أدوات عامة</div></div></div>
+<p class="desc">يجعل فلاشة واحدة تقلع من عدة ملفات ISO بمجرد نسخها.</p>
+<div class="tags"><span class="tag free">مجاني</span><span class="tag lic" dir="ltr">GPL-3.0</span><span class="tag lv2">متوسط</span></div>
+<div class="tags"><span class="tag plat">ويندوز</span><span class="tag plat">لينكس</span></div>
+<div class="meta"><span class="meta-i">النجوم: <b dir="ltr">82,080</b></span><span class="meta-i">آخر إصدار: <b dir="ltr">v1.1.19</b></span></div>
+<details><summary>التفاصيل وخطوات التسطيب</summary>
+<div class="det">
+<h4>لمن تصلح</h4><p>فنيو الصيانة.</p>
+<h4>خطوات التسطيب</h4><ol><li>حمّل من ventoy.net.</li><li>شغّل Ventoy2Disk على الفلاشة (سيُمسح محتواها).</li><li>انسخ ملفات ISO إلى الفلاشة.</li><li>أقلع منها واختر النظام.</li></ol>
+<h4>المتطلبات</h4><p>فلاشة.</p>
+<div class="two"><div><h4>الإيجابيات</h4><ul><li>ISO متعددة</li><li>GPL-3.0</li></ul></div><div><h4>العيوب</h4><ul><li>قد لا يعمل مع كل الأجهزة والـ Secure Boot دون إعداد</li></ul></div></div>
+<h4>البدائل</h4><p>Rufus</p>
+<h4>ملاحظة الأمان</h4><ul class="sec"><li>مستودع رسمي على GitHub: ventoy/Ventoy</li><li>الرخصة: GPL-3.0</li><li>نجوم المستودع: 82,080 وآخر نشاط في المستودع: 2026-12-07 (وقت البناء 2026-12-18)</li><li>آخر إصدار منشور وقت البناء: v1.1.19</li></ul>
+</div></details>
+<div class="links"><a class="btn" href="https://github.com/ventoy/Ventoy" target="_blank" rel="noopener noreferrer">المستودع الرسمي على GitHub</a><a class="btn ghost" href="https://ventoy.net" target="_blank" rel="noopener noreferrer">الموقع الرسمي</a></div>
+</article>
+  </div>
+  <div class="empty" id="empty" hidden>لا توجد أدوات مطابقة. جرّب تخفيف الفلاتر.</div>
+  <div class="pager" id="pager"></div>
+ </div>
+</main>
+
+<section class="wrap method"><h2>كيف تحققنا</h2>
+<ul>
+<li>كل أداة مأخوذة من مستودعها الرسمي على GitHub. الأرقام (النجوم، آخر نشاط، آخر إصدار، الرخصة) قُرئت من GitHub بتاريخ 2026-12-18، وقد تتغير بعد ذلك.</li>
+<li>الأدوات المذكورة في صفحات PrivacyGuides عُلّمت بذلك. غياب العلامة لا يعني أن الأداة غير آمنة، بل أننا لم نجدها هناك.</li>
+<li>حمّل دائمًا من الرابط الرسمي المعروض في البطاقة، وتحقق من التوقيع أو بصمة الملف إن وفّرها المشروع.</li>
+<li>الأدوات مفتوحة المصدر ومجانية الاستخدام، لكن بعض الخدمات المرتبطة بها (مثل VPN) قد تكون مدفوعة، وهذا مذكور في ملاحظة الأداة.</li>
+</ul></section>
+
+<footer class="foot"><div class="wrap">
+ <div class="fcols">
+  <div><b>أدلة</b><a href="https://egyptiantechnologists.com/et-guides/" rel="noopener">دليل الأمن السيبراني</a><a href="https://egyptiantechnologists.com/et-guides/" rel="noopener">دليل الذكاء الاصطناعي</a></div>
+  <div><b>التكنولوجيون المصريون</b><a href="https://egyptiantechnologists.com/" rel="noopener">الموقع الرسمي</a><a href="https://egyptiantechnologists.com/courses" rel="noopener">الكورسات</a></div>
+ </div>
+ <p class="copy">© 2026 التكنولوجيون المصريون. المحتوى تعليمي ولا يُغني عن استشارة مختص. آخر تحديث للبيانات: ١٨ ديسمبر ٢٠٢٦.</p>
+</div></footer>
+<script src="app.js"></script>
+</body></html>

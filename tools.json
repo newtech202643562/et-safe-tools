@@ -1,0 +1,928 @@
+[
+ {
+  "id": "keepassxc",
+  "name": "KeePassXC",
+  "section": "security",
+  "type": "مدير كلمات المرور",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "GPL-2.0 أو GPL-3.0",
+  "stars": 30699,
+  "last_push": "2026-12-15",
+  "release": "",
+  "repo": "https://github.com/keepassxreboot/keepassxc",
+  "site": "https://keepassxc.org"
+ },
+ {
+  "id": "aegis-authenticator",
+  "name": "Aegis Authenticator",
+  "section": "security",
+  "type": "المصادقة الثنائية (2FA)",
+  "level": "مبتدئ",
+  "platforms": [
+   "أندرويد"
+  ],
+  "license": "GPL-3.0",
+  "stars": 13859,
+  "last_push": "2026-11-27",
+  "release": "v3.4.3",
+  "repo": "https://github.com/beemdevelopment/Aegis",
+  "site": "https://getaegis.app"
+ },
+ {
+  "id": "ente-auth",
+  "name": "Ente Auth",
+  "section": "security",
+  "type": "المصادقة الثنائية (2FA)",
+  "level": "مبتدئ",
+  "platforms": [
+   "أندرويد",
+   "iOS",
+   "ويندوز",
+   "ماك",
+   "لينكس",
+   "المتصفح"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 31156,
+  "last_push": "2026-12-18",
+  "release": "",
+  "repo": "https://github.com/ente-io/ente",
+  "site": "https://ente.io"
+ },
+ {
+  "id": "cryptomator",
+  "name": "Cryptomator",
+  "section": "security",
+  "type": "التشفير",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس",
+   "أندرويد",
+   "iOS"
+  ],
+  "license": "GPL-3.0",
+  "stars": 16725,
+  "last_push": "2026-12-17",
+  "release": "1.20.0",
+  "repo": "https://github.com/cryptomator/cryptomator",
+  "site": "https://cryptomator.org"
+ },
+ {
+  "id": "veracrypt",
+  "name": "VeraCrypt",
+  "section": "security",
+  "type": "التشفير",
+  "level": "متقدم",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "رخصة مركّبة: Apache 2.0 مع TrueCrypt License (راجع License.txt)",
+  "stars": 12370,
+  "last_push": "2026-12-14",
+  "release": "VeraCrypt_1.26.31",
+  "repo": "https://github.com/veracrypt/VeraCrypt",
+  "site": "https://veracrypt.io"
+ },
+ {
+  "id": "age",
+  "name": "age",
+  "section": "security",
+  "type": "التشفير",
+  "level": "متقدم",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "BSD-3-Clause",
+  "stars": 24972,
+  "last_push": "2026-12-01",
+  "release": "v1.4.0",
+  "repo": "https://github.com/FiloSottile/age",
+  "site": null
+ },
+ {
+  "id": "gocryptfs",
+  "name": "gocryptfs",
+  "section": "security",
+  "type": "التشفير",
+  "level": "متقدم",
+  "platforms": [
+   "لينكس",
+   "ماك"
+  ],
+  "license": "MIT",
+  "stars": 4849,
+  "last_push": "2026-12-17",
+  "release": "v2.7.0",
+  "repo": "https://github.com/rfjakob/gocryptfs",
+  "site": null
+ },
+ {
+  "id": "tailscale",
+  "name": "Tailscale",
+  "section": "security",
+  "type": "الشبكات وVPN",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس",
+   "أندرويد",
+   "iOS"
+  ],
+  "license": "BSD-3-Clause",
+  "stars": 41098,
+  "last_push": "2026-12-18",
+  "release": "v1.106.7",
+  "repo": "https://github.com/tailscale/tailscale",
+  "site": "https://tailscale.com"
+ },
+ {
+  "id": "mullvad-vpn",
+  "name": "Mullvad VPN",
+  "section": "security",
+  "type": "الشبكات وVPN",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس",
+   "أندرويد",
+   "iOS"
+  ],
+  "license": "GPL-3.0",
+  "stars": 7887,
+  "last_push": "2026-12-18",
+  "release": "",
+  "repo": "https://github.com/mullvad/mullvadvpn-app",
+  "site": "https://mullvad.net"
+ },
+ {
+  "id": "proton-vpn",
+  "name": "Proton VPN",
+  "section": "security",
+  "type": "الشبكات وVPN",
+  "level": "مبتدئ",
+  "platforms": [
+   "أندرويد"
+  ],
+  "license": "GPL-3.0",
+  "stars": 4454,
+  "last_push": "2026-12-15",
+  "release": "5.22.38.0",
+  "repo": "https://github.com/ProtonVPN/android-app",
+  "site": "https://protonvpn.com"
+ },
+ {
+  "id": "syncthing",
+  "name": "Syncthing",
+  "section": "security",
+  "type": "الشبكات وVPN",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MPL-2.0",
+  "stars": 91819,
+  "last_push": "2026-12-15",
+  "release": "v2.2.0",
+  "repo": "https://github.com/syncthing/syncthing",
+  "site": "https://syncthing.net"
+ },
+ {
+  "id": "ublock-origin",
+  "name": "uBlock Origin",
+  "section": "security",
+  "type": "حماية الخصوصية",
+  "level": "مبتدئ",
+  "platforms": [
+   "المتصفح"
+  ],
+  "license": "GPL-3.0",
+  "stars": 70352,
+  "last_push": "2026-12-18",
+  "release": "1.77.4",
+  "repo": "https://github.com/gorhill/uBlock",
+  "site": null
+ },
+ {
+  "id": "privacy-badger",
+  "name": "Privacy Badger",
+  "section": "security",
+  "type": "حماية الخصوصية",
+  "level": "مبتدئ",
+  "platforms": [
+   "المتصفح"
+  ],
+  "license": "GPL-3.0 أو أحدث",
+  "stars": 3913,
+  "last_push": "2026-12-17",
+  "release": "release-2026.9.15",
+  "repo": "https://github.com/EFForg/privacybadger",
+  "site": "https://privacybadger.org"
+ },
+ {
+  "id": "clearurls",
+  "name": "ClearURLs",
+  "section": "security",
+  "type": "حماية الخصوصية",
+  "level": "مبتدئ",
+  "platforms": [
+   "المتصفح"
+  ],
+  "license": "LGPL-3.0",
+  "stars": 5179,
+  "last_push": "2026-11-21",
+  "release": "1.28.0",
+  "repo": "https://github.com/ClearURLs/Addon",
+  "site": "https://clearurls.xyz"
+ },
+ {
+  "id": "signal",
+  "name": "Signal",
+  "section": "security",
+  "type": "حماية الخصوصية",
+  "level": "مبتدئ",
+  "platforms": [
+   "أندرويد"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 29814,
+  "last_push": "2026-12-17",
+  "release": "v8.39.5",
+  "repo": "https://github.com/signalapp/Signal-Android",
+  "site": "https://signal.org"
+ },
+ {
+  "id": "signal-desktop",
+  "name": "Signal Desktop",
+  "section": "security",
+  "type": "حماية الخصوصية",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 16803,
+  "last_push": "2026-12-18",
+  "release": "v8.39.2",
+  "repo": "https://github.com/signalapp/Signal-Desktop",
+  "site": "https://signal.org"
+ },
+ {
+  "id": "clamav",
+  "name": "ClamAV",
+  "section": "security",
+  "type": "فحص الملفات والروابط",
+  "level": "متوسط",
+  "platforms": [
+   "لينكس",
+   "ماك",
+   "ويندوز"
+  ],
+  "license": "GPL-2.0",
+  "stars": 7883,
+  "last_push": "2026-12-16",
+  "release": "clamav-1.5.5",
+  "repo": "https://github.com/Cisco-Talos/clamav",
+  "site": null
+ },
+ {
+  "id": "yara",
+  "name": "YARA",
+  "section": "security",
+  "type": "فحص الملفات والروابط",
+  "level": "متقدم",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "BSD-3-Clause",
+  "stars": 10119,
+  "last_push": "2026-12-05",
+  "release": "v4.6.0",
+  "repo": "https://github.com/VirusTotal/yara",
+  "site": "https://virustotal.github.io/yara"
+ },
+ {
+  "id": "dangerzone",
+  "name": "Dangerzone",
+  "section": "security",
+  "type": "فحص الملفات والروابط",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 5887,
+  "last_push": "2026-12-17",
+  "release": "v0.11.2",
+  "repo": "https://github.com/freedomofpress/dangerzone",
+  "site": "https://dangerzone.rocks"
+ },
+ {
+  "id": "lynis",
+  "name": "Lynis",
+  "section": "security",
+  "type": "فحص الملفات والروابط",
+  "level": "متقدم",
+  "platforms": [
+   "لينكس",
+   "ماك"
+  ],
+  "license": "GPL-3.0",
+  "stars": 16954,
+  "last_push": "2026-11-20",
+  "release": "3.1.7",
+  "repo": "https://github.com/CISOfy/lynis",
+  "site": "https://cisofy.com/lynis"
+ },
+ {
+  "id": "trivy",
+  "name": "Trivy",
+  "section": "security",
+  "type": "فحص الملفات والروابط",
+  "level": "متقدم",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "Apache-2.0",
+  "stars": 41046,
+  "last_push": "2026-12-18",
+  "release": "v0.77.0",
+  "repo": "https://github.com/aquasecurity/trivy",
+  "site": "https://trivy.dev"
+ },
+ {
+  "id": "gitleaks",
+  "name": "Gitleaks",
+  "section": "security",
+  "type": "فحص الملفات والروابط",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MIT",
+  "stars": 31931,
+  "last_push": "2026-12-09",
+  "release": "v8.30.1",
+  "repo": "https://github.com/gitleaks/gitleaks",
+  "site": null
+ },
+ {
+  "id": "ollama",
+  "name": "Ollama",
+  "section": "ai",
+  "type": "تشغيل النماذج محليًا",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MIT",
+  "stars": 190632,
+  "last_push": "2026-12-18",
+  "release": "v0.40.24",
+  "repo": "https://github.com/ollama/ollama",
+  "site": "https://ollama.com"
+ },
+ {
+  "id": "llama-cpp",
+  "name": "llama.cpp",
+  "section": "ai",
+  "type": "تشغيل النماذج محليًا",
+  "level": "متقدم",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MIT",
+  "stars": 139735,
+  "last_push": "2026-12-18",
+  "release": "v1.2.0",
+  "repo": "https://github.com/ggml-org/llama.cpp",
+  "site": null
+ },
+ {
+  "id": "gpt4all",
+  "name": "GPT4All",
+  "section": "ai",
+  "type": "تشغيل النماذج محليًا",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MIT",
+  "stars": 77328,
+  "last_push": "2025-05-27",
+  "release": "v3.10.0",
+  "repo": "https://github.com/nomic-ai/gpt4all",
+  "site": "https://gpt4all.io"
+ },
+ {
+  "id": "jan",
+  "name": "Jan",
+  "section": "ai",
+  "type": "تشغيل النماذج محليًا",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "Apache-2.0",
+  "stars": 46738,
+  "last_push": "2026-11-23",
+  "release": "v0.8.8",
+  "repo": "https://github.com/janhq/jan",
+  "site": "https://jan.ai"
+ },
+ {
+  "id": "koboldcpp",
+  "name": "KoboldCpp",
+  "section": "ai",
+  "type": "تشغيل النماذج محليًا",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 12567,
+  "last_push": "2026-12-18",
+  "release": "",
+  "repo": "https://github.com/LostRuins/koboldcpp",
+  "site": "https://koboldcpp.net"
+ },
+ {
+  "id": "localai",
+  "name": "LocalAI",
+  "section": "ai",
+  "type": "تشغيل النماذج محليًا",
+  "level": "متقدم",
+  "platforms": [
+   "لينكس",
+   "ماك",
+   "ويندوز"
+  ],
+  "license": "MIT",
+  "stars": 50950,
+  "last_push": "2026-12-18",
+  "release": "v5.2.0",
+  "repo": "https://github.com/mudler/LocalAI",
+  "site": "https://localai.io"
+ },
+ {
+  "id": "anythingllm",
+  "name": "AnythingLLM",
+  "section": "ai",
+  "type": "واجهات وملفاتك",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MIT",
+  "stars": 69386,
+  "last_push": "2026-12-17",
+  "release": "v1.21.0",
+  "repo": "https://github.com/Mintplex-Labs/anything-llm",
+  "site": "https://anythingllm.com"
+ },
+ {
+  "id": "text-generation-webui",
+  "name": "text-generation-webui",
+  "section": "ai",
+  "type": "واجهات وملفاتك",
+  "level": "متقدم",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 47771,
+  "last_push": "2026-08-17",
+  "release": "v4.9",
+  "repo": "https://github.com/oobabooga/textgen",
+  "site": null
+ },
+ {
+  "id": "privategpt",
+  "name": "PrivateGPT",
+  "section": "ai",
+  "type": "واجهات وملفاتك",
+  "level": "متقدم",
+  "platforms": [
+   "لينكس",
+   "ماك",
+   "ويندوز"
+  ],
+  "license": "Apache-2.0",
+  "stars": 57683,
+  "last_push": "2026-12-18",
+  "release": "v1.0.1",
+  "repo": "https://github.com/zylon-ai/private-gpt",
+  "site": null
+ },
+ {
+  "id": "whisper-cpp",
+  "name": "whisper.cpp",
+  "section": "ai",
+  "type": "الصوت والصورة والترجمة",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس",
+   "أندرويد"
+  ],
+  "license": "MIT",
+  "stars": 56234,
+  "last_push": "2026-12-11",
+  "release": "v1.9.6",
+  "repo": "https://github.com/ggml-org/whisper.cpp",
+  "site": null
+ },
+ {
+  "id": "faster-whisper",
+  "name": "faster-whisper",
+  "section": "ai",
+  "type": "الصوت والصورة والترجمة",
+  "level": "متقدم",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MIT",
+  "stars": 27604,
+  "last_push": "2026-12-17",
+  "release": "v1.2.1",
+  "repo": "https://github.com/SYSTRAN/faster-whisper",
+  "site": null
+ },
+ {
+  "id": "comfyui",
+  "name": "ComfyUI",
+  "section": "ai",
+  "type": "الصوت والصورة والترجمة",
+  "level": "متقدم",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "GPL-3.0",
+  "stars": 151917,
+  "last_push": "2026-12-18",
+  "release": "v0.49.0",
+  "repo": "https://github.com/Comfy-Org/ComfyUI",
+  "site": "https://www.comfy.org"
+ },
+ {
+  "id": "invokeai",
+  "name": "InvokeAI",
+  "section": "ai",
+  "type": "الصوت والصورة والترجمة",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "Apache-2.0",
+  "stars": 29382,
+  "last_push": "2026-12-18",
+  "release": "v7.0.0",
+  "repo": "https://github.com/invoke-ai/InvokeAI",
+  "site": null
+ },
+ {
+  "id": "tesseract",
+  "name": "Tesseract",
+  "section": "ai",
+  "type": "الصوت والصورة والترجمة",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "Apache-2.0",
+  "stars": 77969,
+  "last_push": "2026-12-18",
+  "release": "5.5.5",
+  "repo": "https://github.com/tesseract-ocr/tesseract",
+  "site": "https://tesseract-ocr.github.io"
+ },
+ {
+  "id": "argos-translate",
+  "name": "Argos Translate",
+  "section": "ai",
+  "type": "الصوت والصورة والترجمة",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MIT",
+  "stars": 6736,
+  "last_push": "2026-11-28",
+  "release": "v1.4.0",
+  "repo": "https://github.com/argosopentech/argos-translate",
+  "site": null
+ },
+ {
+  "id": "vscodium",
+  "name": "VSCodium",
+  "section": "oss",
+  "type": "التطوير",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "MIT",
+  "stars": 34554,
+  "last_push": "2026-12-17",
+  "release": "1.143.17232",
+  "repo": "https://github.com/VSCodium/vscodium",
+  "site": "https://vscodium.com"
+ },
+ {
+  "id": "notepad",
+  "name": "Notepad++",
+  "section": "oss",
+  "type": "إنتاجية",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز"
+  ],
+  "license": "GPL (راجع COPYING)",
+  "stars": 30187,
+  "last_push": "2026-12-18",
+  "release": "v8.9.9.1",
+  "repo": "https://github.com/notepad-plus-plus/notepad-plus-plus",
+  "site": "https://notepad-plus-plus.org"
+ },
+ {
+  "id": "logseq",
+  "name": "Logseq",
+  "section": "oss",
+  "type": "إنتاجية",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس",
+   "أندرويد",
+   "iOS"
+  ],
+  "license": "AGPL-3.0",
+  "stars": 45935,
+  "last_push": "2026-12-18",
+  "release": "2.0.4",
+  "repo": "https://github.com/logseq/logseq",
+  "site": "https://logseq.com"
+ },
+ {
+  "id": "calibre",
+  "name": "Calibre",
+  "section": "oss",
+  "type": "إنتاجية",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "GPL-3.0",
+  "stars": 26785,
+  "last_push": "2026-12-18",
+  "release": "v9.21.0",
+  "repo": "https://github.com/kovidgoyal/calibre",
+  "site": "https://calibre-ebook.com"
+ },
+ {
+  "id": "penpot",
+  "name": "Penpot",
+  "section": "oss",
+  "type": "التصميم",
+  "level": "متوسط",
+  "platforms": [
+   "المتصفح",
+   "لينكس"
+  ],
+  "license": "MPL-2.0",
+  "stars": 63602,
+  "last_push": "2026-12-18",
+  "release": "2.20.0",
+  "repo": "https://github.com/penpot/penpot",
+  "site": "https://penpot.app"
+ },
+ {
+  "id": "excalidraw",
+  "name": "Excalidraw",
+  "section": "oss",
+  "type": "التصميم",
+  "level": "مبتدئ",
+  "platforms": [
+   "المتصفح"
+  ],
+  "license": "MIT",
+  "stars": 137641,
+  "last_push": "2026-12-18",
+  "release": "v0.18.1",
+  "repo": "https://github.com/excalidraw/excalidraw",
+  "site": "https://excalidraw.com"
+ },
+ {
+  "id": "obs-studio",
+  "name": "OBS Studio",
+  "section": "oss",
+  "type": "الوسائط",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "GPL-2.0",
+  "stars": 81169,
+  "last_push": "2026-12-18",
+  "release": "33.0.3",
+  "repo": "https://github.com/obsproject/obs-studio",
+  "site": "https://obsproject.com"
+ },
+ {
+  "id": "audacity",
+  "name": "Audacity",
+  "section": "oss",
+  "type": "الوسائط",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "GPL-3.0 (مع بعض الملفات بـ GPL-2.0)",
+  "stars": 19370,
+  "last_push": "2026-12-18",
+  "release": "Audacity-4.0.2",
+  "repo": "https://github.com/audacity/audacity",
+  "site": "https://audacityteam.org"
+ },
+ {
+  "id": "handbrake",
+  "name": "HandBrake",
+  "section": "oss",
+  "type": "الوسائط",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "GPL-2.0 (راجع COPYING)",
+  "stars": 25433,
+  "last_push": "2026-12-18",
+  "release": "1.11.2",
+  "repo": "https://github.com/HandBrake/HandBrake",
+  "site": "https://handbrake.fr"
+ },
+ {
+  "id": "yt-dlp",
+  "name": "yt-dlp",
+  "section": "oss",
+  "type": "الوسائط",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "Unlicense",
+  "stars": 216501,
+  "last_push": "2026-12-17",
+  "release": "2026.12.12",
+  "repo": "https://github.com/yt-dlp/yt-dlp",
+  "site": null
+ },
+ {
+  "id": "localsend",
+  "name": "LocalSend",
+  "section": "oss",
+  "type": "أدوات عامة",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس",
+   "أندرويد",
+   "iOS"
+  ],
+  "license": "Apache-2.0",
+  "stars": 104711,
+  "last_push": "2026-12-14",
+  "release": "v1.19.1",
+  "repo": "https://github.com/localsend/localsend",
+  "site": "https://localsend.org"
+ },
+ {
+  "id": "flameshot",
+  "name": "Flameshot",
+  "section": "oss",
+  "type": "أدوات عامة",
+  "level": "مبتدئ",
+  "platforms": [
+   "ويندوز",
+   "ماك",
+   "لينكس"
+  ],
+  "license": "GPL-3.0",
+  "stars": 31941,
+  "last_push": "2026-12-16",
+  "release": "v15.0.0",
+  "repo": "https://github.com/flameshot-org/flameshot",
+  "site": "https://flameshot.org"
+ },
+ {
+  "id": "sharex",
+  "name": "ShareX",
+  "section": "oss",
+  "type": "أدوات عامة",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز"
+  ],
+  "license": "GPL-3.0",
+  "stars": 42385,
+  "last_push": "2026-12-12",
+  "release": "v22.5.0",
+  "repo": "https://github.com/ShareX/ShareX",
+  "site": "https://getsharex.com"
+ },
+ {
+  "id": "rufus",
+  "name": "Rufus",
+  "section": "oss",
+  "type": "أدوات عامة",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز"
+  ],
+  "license": "GPL-3.0",
+  "stars": 38734,
+  "last_push": "2026-12-17",
+  "release": "v4.16",
+  "repo": "https://github.com/pbatard/rufus",
+  "site": "https://rufus.ie"
+ },
+ {
+  "id": "ventoy",
+  "name": "Ventoy",
+  "section": "oss",
+  "type": "أدوات عامة",
+  "level": "متوسط",
+  "platforms": [
+   "ويندوز",
+   "لينكس"
+  ],
+  "license": "GPL-3.0",
+  "stars": 82080,
+  "last_push": "2026-12-07",
+  "release": "v1.1.19",
+  "repo": "https://github.com/ventoy/Ventoy",
+  "site": "https://ventoy.net"
+ }
+]
